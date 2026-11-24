@@ -464,5 +464,65 @@
   "printed_page": "4",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 35,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "सप्तमं कांस्यतालाख्यं मेघशब्दस्तथाष्टमम् । नवमोऽप्यग्निदाहश्च दशमो दुन्दुभिस्वनः ॥",
+  "scan_page": [
+   60
+  ],
+  "printed_page": "5",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 36,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "अनाहतनिनादोऽयं पवनान्तविनिर्गतः । ध्वनितेन विना यस्तु नादश्चैवमपण्डितः ॥",
+  "scan_page": [
+   60
+  ],
+  "printed_page": "5",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 37,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "चिनोति रसमुद्धृत्य चिञ्चिनोति भगाश्रितम् । विरसांशेन संप्राप्तं मेघशब्देन चाविशेत् ॥",
+  "scan_page": [
+   60
+  ],
+  "printed_page": "5",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 38,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "मज्जां पतति निर्घोषः संस्थितोदधिभीषणः । कांस्यताले नभःशब्दः प्राणमेघध्वनिः क्रमात् ॥",
+  "scan_page": [
+   60
+  ],
+  "printed_page": "5",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 39,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "जीवश्चैवाग्निदाहः स्यान्मोक्षः समरसो भवेत् । विशुद्धमित्थमात्मानं पश्येत चात्मनात्मनि ॥",
+  "scan_page": [
+   60
+  ],
+  "printed_page": "5",
+  "uncertain": [],
+  "notes": []
  }
 ]
