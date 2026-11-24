@@ -726,5 +726,75 @@
   "printed_page": "६",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 55,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "शृङ्गारादिनवनाट्यरसाः इति हास्यादिभावाः शृङ्गारादीनाम् ।",
+  "scan_page": [
+   61
+  ],
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": [
+   "शृ is printed with the old ligature form (श with a ṛ hook resembling श्ट); transcribed शृ."
+  ]
+ },
+ {
+  "n": 56,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "कटुक-तिक्त-कषायाम्लमधुर-लवणाश्च – इति षट् आस्वादाः ।",
+  "scan_page": [
+   61
+  ],
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphen after मधुर kept."
+  ]
+ },
+ {
+  "n": 57,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "शुभमशुभं च – इति कर्मद्वयम् ।",
+  "scan_page": [
+   61
+  ],
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 58,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "प्राणापान-समानो-दान-व्याना, नाग-कूर्म-कृकर-देवदत्त-धनञ्ज-याश्च – इति दश वाताः ।",
+  "scan_page": [
+   61
+  ],
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphens after समानो and धनञ्ज kept.",
+   "sic: printed व्याना, (expected व्यानाः); no visarga seen before the comma.",
+   "कृ printed with the old ṛ ligature."
+  ]
+ },
+ {
+  "n": 59,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इडा-पिङ्गला- सुषुम्ना-गान्धारी- हस्तिजिह्वा- यशस्विनी-पूषालम्बुसा-कुहू-शङ्खिनीप्रभृतयः द्वासप्ततिर्नाडीसहस्राणि ।",
+  "scan_page": [
+   61
+  ],
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": [
+   "Spaces after some hyphens kept as printed. Hyphens after सुषुम्ना and पूषालम्बुसा fall at line ends."
+  ]
  }
 ]
