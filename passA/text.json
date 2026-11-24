@@ -1139,5 +1139,83 @@
   "notes": [
    "Introduces the quoted verse that follows."
   ]
+ },
+ {
+  "n": 85,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘जीवन्मुक्तिपदे देवि चित्तं बीजनिरञ्जनम् । मृत्युमार्गस्थितो योगी ज्ञात्वा कर्म समभ्यसेत् ॥’",
+  "scan_page": [
+   64
+  ],
+  "printed_page": "9",
+  "uncertain": [
+   "बीज: ब/व in small type, read ब."
+  ],
+  "notes": [
+   "Printed in small type within single quotation marks, which are kept. Followed by a horizontal rule."
+  ]
+ },
+ {
+  "n": 86,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "उम्मजन्त मरण हकारण मरणहजं मह । अब सुजीवनमरण हसरण गतकन्दुनाविहत इतासु ॥",
+  "scan_page": [
+   64
+  ],
+  "printed_page": "9",
+  "uncertain": [
+   "हकारण: the first letter may carry a virāma (ह्कारण).",
+   "अब: the second letter shows the inner stroke of ब (not अथ).",
+   "हसरण: first letter read ह.",
+   "नाविहत: व/ब not certain.",
+   "The whole couplet is in a vernacular (not Sanskrit) and cannot be checked by sense. Crop: passA/crops/p64_vernacular.png"
+  ],
+  "notes": [
+   "A vernacular couplet set between two horizontal rules, in medium type; transcribed letter by letter as printed. Printed with no space before the final double daṇḍa; normalised."
+  ]
+ },
+ {
+  "n": 87,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति जीवन्मुक्तिपदम्, अनेन मार्गेण स्थिरत्वं भवति ।",
+  "scan_page": [
+   64
+  ],
+  "printed_page": "9",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 88,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "अथाधारणकर्मोदितशङ्खिनीभेदव्य-वस्थाव्याख्या–गुदमेढ्रान्तरे त्रिकोणत्रिधा-वर्तभगमण्डलमुच्यते, तत्र आधारग्रन्थय एक-द्वित्रयश्च इति, एकद्वित्रयाणां मध्ये ग्रन्थी-नामुपान्तरे चतुष्पत्रं पद्मम् अधोमुखं तिष्ठति, तत्र कर्णिकामध्ये मृणालसूत्रपरिमाणा शङ्खा-वर्ता तत्र प्रवालाङ्कुरसन्निभा द्वित्रिनाडीभूता कुण्डलिनी शक्तिः चैतन्यबीजमुखं गत्वा सुप्ता ।",
+  "scan_page": [
+   64,
+   65
+  ],
+  "printed_page": "9-10",
+  "uncertain": [],
+  "notes": [
+   "Line-end hyphens after भेदव्य, त्रिधा (page break), एक, ग्रन्थी and शङ्खा kept. Crop: passA/crops/p64_gudamedhra.png",
+   "A printer's signature mark २ stands at the foot of printed p. 9; not transcribed."
+  ]
+ },
+ {
+  "n": 89,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "तत्र त्रिपथमध्ये तु सूक्ष्मीभूता व्यवस्थिता । ऊर्णातन्तुनिभाकारा गता सा नाभिमण्डलम् ॥",
+  "scan_page": [
+   65
+  ],
+  "printed_page": "10",
+  "uncertain": [],
+  "notes": [
+   "Small-type verses."
+  ]
  }
 ]
