@@ -653,5 +653,67 @@
   "printed_page": "6",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 50,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "रागो द्वेषो लज्जा भयं मोहश्च–इति पञ्चगुण आकाशः–इति पञ्चगुणालङ्कृतानि पञ्चतत्त्वानि ।",
+  "scan_page": [
+   61
+  ],
+  "printed_page": "6",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 51,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "शब्दः स्पर्शः रसः रूपं गन्धश्च–इति पञ्च भूतगुणाः ।",
+  "scan_page": [
+   61
+  ],
+  "printed_page": "6",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 52,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "शृङ्गारादिनवनाट्यरसाः इति हास्यादिभावाः शृङ्गारादीनाम् ।",
+  "scan_page": [
+   61
+  ],
+  "printed_page": "6",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 53,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "कटुक-तिक्त-कषायाम्लमधुर-लवणाश्च–इति षट् आस्वादाः ।",
+  "scan_page": [
+   61
+  ],
+  "printed_page": "6",
+  "uncertain": [],
+  "notes": [
+   "Hyphens inside compounds are printed; the one after मधुर falls at a line end."
+  ]
+ },
+ {
+  "n": 54,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "शुभमशुभं च–इति कर्मद्वयम् ।",
+  "scan_page": [
+   61
+  ],
+  "printed_page": "6",
+  "uncertain": [],
+  "notes": []
  }
 ]
