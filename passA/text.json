@@ -789,5 +789,73 @@
   "notes": [
    "Line-end hyphen after मानाह kept."
   ]
+ },
+ {
+  "n": 60,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "विवेक-बोधस-न्तोष-हर्ष-पुलक-क्षमोपशम-ध्यान-ज्ञानोत्सव-राग-वैराग्यानन्द-कम्प-मूर्च्छा-विकार-मनो-वासनादीनि प्रकृतिस्वरूपाणि ।",
+  "scan_page": [
+   62
+  ],
+  "printed_page": "7",
+  "uncertain": [],
+  "notes": [
+   "Line-end hyphens after बोधस, ज्ञानोत्सव and मनो kept; spaces printed after some compound hyphens not kept."
+  ]
+ },
+ {
+  "n": 61,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "रोम्णां कोटित्रयं सार्धं ।",
+  "scan_page": [
+   62
+  ],
+  "printed_page": "7",
+  "uncertain": [],
+  "notes": [
+   "Crop: passA/crops/p62_sardham.png"
+  ]
+ },
+ {
+  "n": 62,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "वात-पित्त-श्लेष्माण–इति प्रकृतित्रयम् ।",
+  "scan_page": [
+   62
+  ],
+  "printed_page": "7",
+  "uncertain": [],
+  "notes": [
+   "sic: printed श्लेष्माण (expected श्लेष्माणः)."
+  ]
+ },
+ {
+  "n": 63,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "वातः प्राणप्रकृतिः, पित्तं हुताशनोद्भूतं, श्लेष्मा निरोधात् भवति ।",
+  "scan_page": [
+   62
+  ],
+  "printed_page": "7",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 64,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "त्वक् असृक् मांसं मेदः अस्थि मज्जा शुक्रं प्राणो जीवः शक्तिः–इति दश धातवः ।",
+  "scan_page": [
+   62
+  ],
+  "printed_page": "7",
+  "uncertain": [
+   "असृक्: the second akṣara is printed in a form that resembles स्ट; read as the type's सृ ligature. Crop: passA/crops/p62_asrk.png"
+  ],
+  "notes": []
  }
 ]
