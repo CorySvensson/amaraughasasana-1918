@@ -1,0 +1,153 @@
+[
+ {
+  "n": 1,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "अमरौघशासनम् ।",
+  "scan_page": [
+   50
+  ],
+  "printed_page": null,
+  "uncertain": [],
+  "notes": [
+   "Sanskrit title page, main title in large type. Above it on the same page: series line and volume number (not transcribed)."
+  ]
+ },
+ {
+  "n": 2,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "श्रीमन्महामाहेश्वराचार्यवर्य-श्रीसिद्धगोरक्षनाथविरचितम् ।",
+  "scan_page": [
+   50
+  ],
+  "printed_page": null,
+  "uncertain": [],
+  "notes": [
+   "Sanskrit title page, author line. The editor/publication lines below it are not transcribed."
+  ]
+ },
+ {
+  "n": 3,
+  "printed_number": null,
+  "kind": "other",
+  "deva": "ॐ श्रीमदमृतमूर्तये शंकराय नमः",
+  "scan_page": [
+   56
+  ],
+  "printed_page": null,
+  "uncertain": [],
+  "notes": [
+   "Invocation at the head of the text page, small type; a raised dot is printed after ॐ (not transcribed). Crop: passB/crops/p56_om.png"
+  ]
+ },
+ {
+  "n": 4,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "अथ",
+  "scan_page": [
+   56
+  ],
+  "printed_page": null,
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 5,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "अमरौघशासनम् ।",
+  "scan_page": [
+   56
+  ],
+  "printed_page": null,
+  "uncertain": [],
+  "notes": [
+   "Large-type title at start of text."
+  ]
+ },
+ {
+  "n": 6,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "श्रीगोरक्षनाथसिद्धविरचितम् ।",
+  "scan_page": [
+   56
+  ],
+  "printed_page": null,
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 7,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "ऊर्ध्वशक्तिनिपाताच्च तथाधःशक्तिकुञ्चनात् । मध्यशक्तिप्रबोधेन जायते परमं सुखम् ॥",
+  "scan_page": [
+   56
+  ],
+  "printed_page": null,
+  "uncertain": [],
+  "notes": [
+   "Unnumbered verse. Crop: passB/crops/p56_prabodhena.png"
+  ]
+ },
+ {
+  "n": 8,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "ऊर्ध्वशक्तिनिपातः कन्दचतुष्टयेन ज्ञायते ।",
+  "scan_page": [
+   56
+  ],
+  "printed_page": null,
+  "uncertain": [],
+  "notes": [
+   "Printed in larger bold type as a section statement."
+  ]
+ },
+ {
+  "n": 9,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "यच्चन्द्रप्रभवं वराम्बरगतं यल्लिङ्गसंज्ञं जलं स प्राणस्तदधः स्थिरं च कमलं धत्ते मुखोर्ध्वं हृदि । वद्ध्वा कुम्भकमात्मगाढरचितं तद्ब्रह्मनाडीगतं ह्यानेतुं वदने षडध्वगकला सैवंविधा सारणा ॥",
+  "scan_page": [
+   56
+  ],
+  "printed_page": null,
+  "uncertain": [],
+  "notes": [
+   "Unnumbered verse.",
+   "sic: printed वद्ध्वा (expected बद्ध्वा); the initial letter has no ba-stroke. Crop: passB/crops/p56_vaddhva.png"
+  ]
+ },
+ {
+  "n": 10,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "षडध्वगा कथ्यते",
+  "scan_page": [
+   56
+  ],
+  "printed_page": null,
+  "uncertain": [],
+  "notes": [
+   "Bold heading, no daṇḍa."
+  ]
+ },
+ {
+  "n": 11,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "घण्टाकोटिकपोलकोटरकुटीजिह्वाग्रमध्याश्रया-च्छङ्खिन्यागतराजदन्तविवरं प्रान्तोर्ध्ववक्रेण यत् । संप्राप्तं हनुरन्ध्रमूलविधिना यच्चन्द्रतोयं मुखे तत्सर्वं रविकालरूपसदने रक्षेत्परा सारणा ॥",
+  "scan_page": [
+   56
+  ],
+  "printed_page": null,
+  "uncertain": [],
+  "notes": [
+   "Unnumbered verse; line-break hyphen after -मध्याश्रया kept."
+  ]
+ }
+]
