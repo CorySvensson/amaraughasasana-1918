@@ -1,2 +1,5 @@
 source/*.pdf
 pass*/pages/
+compare/pages/
+__pycache__/
+*.part
