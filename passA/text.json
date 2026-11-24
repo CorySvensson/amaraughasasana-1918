@@ -348,5 +348,57 @@
   "notes": [
    "The square brackets [ने] are printed in the text (editorial insertion in the edition), kept as printed."
   ]
+ },
+ {
+  "n": 26,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "आदौ शोषणिकोऽत्र सारणमतः कार्यं महासारणं कर्तव्यं प्रतिसारणं च गुरुणा निर्दिष्टमार्गं क्रमात् । पश्चादेव च शङ्खसारणविधौ कार्यं महासारणं संमूर्च्छा वितताकृतिः प्रतिदिनं वेलात्रयं दीयताम् ॥",
+  "scan_page": [
+   58
+  ],
+  "printed_page": "3",
+  "uncertain": [],
+  "notes": [
+   "Printed with no space before the final double daṇḍa; normalised. Crop: passA/crops/p58_adau.png"
+  ]
+ },
+ {
+  "n": 27,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "आकुञ्च्यागजकामरूपमचलं बन्धत्वजातं तनौ नात्यूर्ध्वे चतुरङ्गुलाग्रविदिते स्थाने हृदा प्राणिते । दन्तैर्बन्धुरिते च वातयुगले प्रश्लेषणाश्लेषणात् नाभिग्रन्थिविमोक्षपातसहजे मार्गे मनःसिद्धयः ॥",
+  "scan_page": [
+   59
+  ],
+  "printed_page": "4",
+  "uncertain": [
+   "नात्यूर्ध्वे: as at unit 18, a dot may also stand over ध्वे."
+  ],
+  "notes": []
+ },
+ {
+  "n": 28,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "दूराकारविसर्पिते च पवने नाभेश्च मार्गस्थिते बन्धेषु त्रिषु सत्सु सोऽपि शिथिले मध्यप्रबोधे सति । क्षिप्रं च ध्रियते द्विपीठमरुतोऽप्यूर्ध्वक्रमाकर्षणे संयुक्तो गतिचित्तशोषणमतः प्राप्येऽनिले तिष्ठति ॥",
+  "scan_page": [
+   59
+  ],
+  "printed_page": "4",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 29,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "मूले मूलोर्ध्वचक्रे वृषणकुलतले वह्निमातङ्गकूले कम्पक्षोभभ्रमाढ्ये ध्वनितपरिचयं घर्मपातोर्ध्वरोम । भूमित्यागं कवित्वं परपुरविशनं वश्यमाकर्षणं च ह्येवं वा चेतनाप्ता प्रभवति निखिला खेचरत्वप्रतिष्ठा ॥",
+  "scan_page": [
+   59
+  ],
+  "printed_page": "4",
+  "uncertain": [],
+  "notes": []
  }
 ]
