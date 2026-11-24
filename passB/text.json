@@ -863,5 +863,73 @@
   "printed_page": "७",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 65,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "वात-पित्त-श्लेष्माण – इति प्रकृतित्रयम् ।",
+  "scan_page": [
+   62
+  ],
+  "printed_page": "७",
+  "uncertain": [],
+  "notes": [
+   "sic: printed श्लेष्माण (expected श्लेष्माणः). Crop: passB/crops/p62_sardham_slesmana.png"
+  ]
+ },
+ {
+  "n": 66,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "वातः प्राणप्रकृतिः, पित्तं हुताशनोद्भूतं, श्लेष्मा निरोधात् भवति ।",
+  "scan_page": [
+   62
+  ],
+  "printed_page": "७",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 67,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "त्वक् असृक् मांसं मेदः अस्थि मज्जा शुक्रं प्राणो जीवः शक्तिः – इति दश धातवः ।",
+  "scan_page": [
+   62
+  ],
+  "printed_page": "७",
+  "uncertain": [],
+  "notes": [
+   "असृक् printed with the old ṛ ligature."
+  ]
+ },
+ {
+  "n": 68,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "घ्राणरन्ध्रद्वयं लोचनरन्ध्रद्वयं कर्ण-रन्ध्रद्वयं मुखरन्ध्रद्वयम् उत्सर्गरन्ध्रद्वयम् – इति दश द्वाराणि ।",
+  "scan_page": [
+   62
+  ],
+  "printed_page": "७",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphen after कर्ण kept."
+  ]
+ },
+ {
+  "n": 69,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "अथ दशमद्वारं द्विविधं शुक्रमा-र्गममृतं, कालमार्गश्च – इति ब्रह्मदण्डमूले रविशशिमध्ये भगाकारमस्ति, तस्मादागतब्र-ह्मदण्डाश्रितं पश्चिमलिङ्गमस्ति, पश्चिमशब्देन स्थानमस्ति, तस्य मध्ये लिङ्गाकारमस्ति ।",
+  "scan_page": [
+   62
+  ],
+  "printed_page": "७",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphens after शुक्रमा and तस्मादागतब्र kept."
+  ]
  }
 ]
