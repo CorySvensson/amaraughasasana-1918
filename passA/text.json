@@ -1067,5 +1067,77 @@
   "notes": [
    "Line-end hyphen after मांसा kept."
   ]
+ },
+ {
+  "n": 80,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "केचिद्व-दन्ति–मूलकन्दोल्लासितकुण्डलिनीसंचारल-क्षणो मोक्षः ।",
+  "scan_page": [
+   64
+  ],
+  "printed_page": "9",
+  "uncertain": [],
+  "notes": [
+   "Line-end hyphens after केचिद्व and संचारल kept."
+  ]
+ },
+ {
+  "n": 81,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "केचिद्वदन्ति–सुसमदृष्टिनिपा-तलक्षणो मोक्षः, इत्येवंविधभावनाश्रितल-क्षणो मोक्षो न भवति ।",
+  "scan_page": [
+   64
+  ],
+  "printed_page": "9",
+  "uncertain": [],
+  "notes": [
+   "Line-end hyphens after निपा and भावनाश्रितल kept."
+  ]
+ },
+ {
+  "n": 82,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "अथ मोक्षपद् कथ्यते–यत्र सहजसमाधिक्रमेण मनसा मनः समालोक्यते स एव मोक्षः ।",
+  "scan_page": [
+   64
+  ],
+  "printed_page": "9",
+  "uncertain": [
+   "मोक्षपद्: the word ends at the line end with a virāma-like stroke under द; no clear anusvara. Crop: passA/crops/p64_mokshapadam.png"
+  ],
+  "notes": [
+   "sic: printed मोक्षपद् (expected मोक्षपदं)."
+  ]
+ },
+ {
+  "n": 83,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "काम-विषहरस्थानं मानसोद्भवः मनोमध्ये कारणं कारणात् उत्पत्तिस्थितिप्रलयाः प्रवर्तन्ते ।",
+  "scan_page": [
+   64
+  ],
+  "printed_page": "9",
+  "uncertain": [],
+  "notes": [
+   "Line-end hyphen after काम kept."
+  ]
+ },
+ {
+  "n": 84,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "उक्तं च भगवता महेश्वरेण ।",
+  "scan_page": [
+   64
+  ],
+  "printed_page": "9",
+  "uncertain": [],
+  "notes": [
+   "Introduces the quoted verse that follows."
+  ]
  }
 ]
