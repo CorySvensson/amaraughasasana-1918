@@ -1352,5 +1352,75 @@
   "notes": [
    "Line-break hyphens after विनि, दक्षि, व्या, दक्षिणना kept."
   ]
+ },
+ {
+  "n": 100,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "यत्र मूलकन्दे पवनोदयः, मनस उदयः, तपनो-दयः, जीवोदयः, शब्दोदयः, मातृकाक्षरो-दयश्च – इति ।",
+  "scan_page": [
+   66
+  ],
+  "printed_page": "११",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphens after तपनो and मातृकाक्षरो kept."
+  ]
+ },
+ {
+  "n": 101,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "मनोमध्ये निद्राविषयम् इच्छा-कार्यो निरञ्जनः परमात्मा ।",
+  "scan_page": [
+   66
+  ],
+  "printed_page": "११",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphen after इच्छा kept."
+  ]
+ },
+ {
+  "n": 102,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "मूलकन्दोद्यतो वायुः सोमसूर्यपथोद्भवः । शक्त्याधारस्थितो याति ब्रह्मदण्डकभेदकः ॥",
+  "scan_page": [
+   66
+  ],
+  "printed_page": "११",
+  "uncertain": [],
+  "notes": [
+   "A stray mark is printed after स्थितो (not transcribed)."
+  ]
+ },
+ {
+  "n": 103,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "मूलकन्दे तु या शक्तिः कुण्डलाकाररूपिणी । उद्गमावर्तवातोऽयं प्राण इत्युच्यते बुधैः ॥",
+  "scan_page": [
+   66
+  ],
+  "printed_page": "११",
+  "uncertain": [
+   "उद्गमावर्त: second conjunct read द्ग; alternative द्भ (उद्भमावर्त)"
+  ],
+  "notes": [
+   "Crop: passB/crops/p66_udgama.png (300-dpi page crop)"
+  ]
+ },
+ {
+  "n": 104,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "कन्ददण्डेन चोद्दण्डैर्भ्रामिता या भुजङ्गिनी । मूर्च्छिता सा शिवं वेत्ति प्राणैरेवं व्यवस्थिता ॥",
+  "scan_page": [
+   66
+  ],
+  "printed_page": "११",
+  "uncertain": [],
+  "notes": []
  }
 ]
