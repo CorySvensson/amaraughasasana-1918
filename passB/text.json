@@ -531,5 +531,69 @@
   "notes": [
    "Crop: passB/crops/p60_nadascaiva.png"
   ]
+ },
+ {
+  "n": 40,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "चिनोति रसमुद्धृत्य चिञ्चिनोति भगाश्रितम् । विरसांशेन संप्राप्तं मेघशब्देन चाविशेत् ॥",
+  "scan_page": [
+   60
+  ],
+  "printed_page": "५",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 41,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "मज्जां पतति निर्घोषः संस्थितोदधिभीषणः । कांस्यताले नभःशब्दः प्राणमेघध्वनिः क्रमात् ॥",
+  "scan_page": [
+   60
+  ],
+  "printed_page": "५",
+  "uncertain": [],
+  "notes": [
+   "Crop: passB/crops/p60_majjam.png"
+  ]
+ },
+ {
+  "n": 42,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "जीवश्चैवाग्निदाहः स्यान्मोक्षः समरसो भवेत् । विशुद्धमित्थमात्मानं पश्येत चात्मनात्मनि ॥",
+  "scan_page": [
+   60
+  ],
+  "printed_page": "५",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 43,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "प्रथमे जनवात्सल्यं द्वितीये रोगनाशनम् । तृतीयेन कवित्वं च दूराकर्षं चतुर्थके ॥",
+  "scan_page": [
+   60
+  ],
+  "printed_page": "५",
+  "uncertain": [],
+  "notes": [
+   "Crop: passB/crops/p60_durakarsa.png"
+  ]
+ },
+ {
+  "n": 44,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "पञ्चमे वाचि कामित्वं षष्ठे भूमिं परित्यजेत् । सप्तमे दूरमालोक्य चाष्टमे वज्रवद्भवेत् ॥",
+  "scan_page": [
+   60
+  ],
+  "printed_page": "५",
+  "uncertain": [],
+  "notes": []
  }
 ]
