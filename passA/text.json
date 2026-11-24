@@ -1356,5 +1356,67 @@
   "notes": [
    "Small-type verse. A stray mark under स्थितो is a type blemish."
   ]
+ },
+ {
+  "n": 100,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "मूलकन्दे तु या शक्तिः कुण्डलाकाररूपिणी । उद्गमावर्तवातोऽयं प्राण इत्युच्यते बुधैः ॥",
+  "scan_page": [
+   66
+  ],
+  "printed_page": "11",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 101,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "कन्ददण्डेन चोद्दण्डैर्भ्रामिता या भुजङ्गिनी । मूर्च्छिता सा शिवं वेत्ति प्राणैरेवं व्यवस्थिता ॥",
+  "scan_page": [
+   66
+  ],
+  "printed_page": "11",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 102,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "जन्मावस्थानादधो लिङ्गः स चाधारकन्दजा-तिमध्यस्थितो गुह्य ऊर्ध्वे भवति, तस्योर्ध्वे लिङ्गस्थानं स्वाधिष्ठानं नाभिमण्डले मणिपूरक-स्योर्ध्वभागेऽनलकः तेनोद्दण्डकाद्यं समाग-च्छति, अधःप्रदेशे मणिपूरकस्य दक्षिणप-श्चिमवर्ति अमेध्यस्थानम्, मध्ये नाभेःकन्दः, तत्र पद्माकृतिः, तत्र शरीरनाडीनामाधारः कथ्यते, हृदये पृथिवीतत्त्वं पीतवर्णं, मध्ये कदम्बगोलकाकृति, तत्र चित्तविश्रान्तिस्थानं तदेव अनलचक्रम्, कण्ठे चोदकप्रवाहपूर्ण-मात्मतत्त्वं तत् विशुद्धिस्थानम्, तालुमध्ये दी-पशिखाकारः सदोद्द्योतः तत्तेजस्तत्त्वम्, कपा-लकन्दराङ्कुरे वायुतत्त्वम्, नासाग्रे आकाश-तत्त्वम्, तस्योर्ध्वे आज्ञास्थानम्, आज्ञास्थाना-न्तरे ग्रन्थिषोडशान्तरे अमृता षोडशी कला, तदन्तरे वालाग्रशतधाश्रया अन्ते तस्योर्ध्वे कलान्ते बिन्दुः, बिन्दुभेदादनन्तरं शृंगाटका-कृतिर्मस्तकस्योद्देशः, तस्मिन् चित्तलयस्थानम्, चित्तस्य शरीरबन्धनाद्द्वयोपेतस्त्रैलोक्यविहारः, तस्याश्रिता ज्ञानशक्तिः, एवं शक्तित्रयालंकृत-श्चिद्दर्पणप्रतिबिम्बः समो विविधभावकलाक-लितः संसारचेष्टावलोकनकुशलः सुप्तावस्थायां रूपी जलचन्द्रवत् दृश्यते यः स परमात्मा सर्वव्यापी महेश्वरः चतुर्दशविधभूतग्रामकर्ता च इति, सोऽयं परमात्मा ॥",
+  "scan_page": [
+   66,
+   67,
+   68
+  ],
+  "printed_page": "11-13",
+  "uncertain": [
+   "काद्यं: the conjunct after का is printed as द्य with anusvara (no reph visible); कार्यं would be expected by sense. Crop: passA/crops/p67_karyam.png",
+   "परमात्मा (first occurrence, line end on p. 13): the final ā-stroke is followed closely by a vertical that could be a daṇḍa; read as no daṇḍa (sentence continues)."
+  ],
+  "notes": [
+   "One long comma-linked prose sentence from printed p. 11 to the double daṇḍa on p. 13; kept as one unit.",
+   "sic: printed सदोद्द्योतः (expected सदोद्योतः). Crop: passA/crops/p67_sadodyotah.png",
+   "वालाग्र is printed with व here (no inner stroke). Crop: passA/crops/p67_valagra.png",
+   "Crop for मात्मतत्त्वं: passA/crops/p67_atmatattvam.png",
+   "Line-end hyphens kept after कन्दजा, मणिपूरक, समाग, दक्षिणप, पूर्ण, दी, कपा, आकाश, आज्ञास्थाना, शृंगाटका, शक्तित्रयालंकृत, कलाक (page break). Wide printed spaces normalised."
+  ]
+ },
+ {
+  "n": 103,
+  "printed_number": null,
+  "kind": "colophon",
+  "deva": "इति श्रीगोरक्षनाथविरचितं परमरहस्योपदेशमहाज्ञान-ममरौघशासनं संपूर्णम् ॥",
+  "scan_page": [
+   68
+  ],
+  "printed_page": "13",
+  "uncertain": [],
+  "notes": [
+   "Set between two horizontal rules; line-end hyphen after महाज्ञान kept. Crop: passA/crops/p68_colophon.png",
+   "Following on the same page: the editor's three closing verses (numbered १-३, marked (तिलकम्)) and a dedication line श्रीमदमरेशशिवार्पणं भूयात् ।; these are editorial matter and are not transcribed."
+  ]
  }
 ]
