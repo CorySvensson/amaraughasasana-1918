@@ -1217,5 +1217,74 @@
   "notes": [
    "Small-type verses."
   ]
+ },
+ {
+  "n": 90,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "चतुरङ्गुलमानेनाप्यष्टधा कुटिलाकृतिः । स्फुरिता नाभिमध्ये तु शाखाशाखमनेकधा ॥",
+  "scan_page": [
+   65
+  ],
+  "printed_page": "10",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 91,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "दशनाड्याश्रितं चक्रं नाभिमध्ये प्रकीर्तितम् । इडा च पिङ्गला चैव सुषुम्ना च तृतीयका ॥",
+  "scan_page": [
+   65
+  ],
+  "printed_page": "10",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 92,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "ऊर्ध्वमार्गस्थिता ह्येता बृहच्छाखावलम्बिताः । जयन्त्यलम्बुसा चैका बृहच्छाखावलम्बिनी ॥",
+  "scan_page": [
+   65
+  ],
+  "printed_page": "10",
+  "uncertain": [
+   "बृहच्छाखा (twice): ब/व in small type, read ब; the second shows the stroke more clearly."
+  ],
+  "notes": []
+ },
+ {
+  "n": 93,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "प्रणीता सा ह्यनेकैस्तु ब्रह्मावर्तेन संस्थिता ।",
+  "scan_page": [
+   65
+  ],
+  "printed_page": "10",
+  "uncertain": [],
+  "notes": [
+   "A single half-verse ending in a single daṇḍa; the prose follows directly."
+  ]
+ },
+ {
+  "n": 94,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "ब्रह्मदण्डचक्रेणासौ कपालकर्परं यावत्, तस्मिन् कपालकर्परे चन्द्रमण्डलान्तर्गतं कपा-ललिङ्गं लम्पिकास्थानोर्ध्वेऽमृतधारामभिस्र-वति, मस्तकमध्ये गर्भे तिष्ठति तदेवामृतं राजदन्तसमये शङ्खिनी ब्रह्मदण्डतले दमयित्वा स्रवति ।",
+  "scan_page": [
+   65,
+   66
+  ],
+  "printed_page": "10-11",
+  "uncertain": [
+   "लम्पिका: the letter after म् is प (no closed loop of ब). Crop: passA/crops/p65_lambika.png"
+  ],
+  "notes": [
+   "Line-end hyphens after कपा and अभिस्र kept. Wide printed spaces normalised. Sentence ends on printed p. 11 with स्रवति ।"
+  ]
  }
 ]
