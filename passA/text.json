@@ -276,5 +276,77 @@
   "printed_page": "3",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 21,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "शङ्खसारणानन्तरं महासारणा कथ्यते",
+  "scan_page": [
+   58
+  ],
+  "printed_page": "3",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 22,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "पश्चादासनशुद्धवातनिकरानादाय कण्ठत्रणात् संस्थाप्या रविमण्डले तु भुजगी संभूतनाडीत्रयात् । देवी मध्यपथोदिता प्रकुरुते कम्पं ततो मूर्च्छनां दूराकर्षणदर्शनं श्रुतिगणांश्चान्या महासारणा ॥",
+  "scan_page": [
+   58
+  ],
+  "printed_page": "3",
+  "uncertain": [
+   "कण्ठत्रणात्: the conjunct has the same shape as त्र in नाडीत्रयात् on the next line; व्र (कण्ठव्रणात्) cannot be fully excluded. Crop: passA/crops/p58_kanthatrana.png"
+  ],
+  "notes": [
+   "sic: printed संस्थाप्या (expected संस्थाप्य)."
+  ]
+ },
+ {
+  "n": 23,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "कर्मान्तरेण महासारणा कथ्यते",
+  "scan_page": [
+   58
+  ],
+  "printed_page": "3",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 24,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "आधाराम्बुजकोशकन्दभुजगी संभूय नाडीत्रयात् चन्द्रार्कोद्भवनाडिकोर्ध्वयुगलं चाद्वैतपथ्यागतम् । तत्रैवाङ्गुलिभिर्निपीड्य क्रमशः शान्तिं मनो मारुतं चन्द्रो याति रविं ततश्च भुवने तुल्या महासारणा ॥",
+  "scan_page": [
+   58
+  ],
+  "printed_page": "3",
+  "uncertain": [
+   "शान्तिं: a small dot over न्ति read as anusvara. Crop: passA/crops/p58_shanti.png"
+  ],
+  "notes": [
+   "A wider space is printed after संभूय; normalised to one space."
+  ]
+ },
+ {
+  "n": 25,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "सूर्यान्तः शशिवीचिदन्तवदन[ने]प्रान्तप्लवौघोरगी संप्राप्ते पवनातिसङ्गहरणे क्षिप्रं ततो धाविता । श्रीमन्मध्यपथान्ततो विदधती कम्पादि कोपान्विता तस्यैवाश्रययायिनोऽपि शशिनो दत्ता सुधा संमता ॥",
+  "scan_page": [
+   58
+  ],
+  "printed_page": "3",
+  "uncertain": [
+   "सङ्गहरणे: between ङ्ग and ह there is a small hook that may be a virāma or part of a ligature (सङ्ग्हरणे); read as सङ्गहरणे. Crop: passA/crops/p58_suryantah.png"
+  ],
+  "notes": [
+   "The square brackets [ने] are printed in the text (editorial insertion in the edition), kept as printed."
+  ]
  }
 ]
