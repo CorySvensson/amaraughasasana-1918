@@ -796,5 +796,72 @@
   "notes": [
    "Spaces after some hyphens kept as printed. Hyphens after सुषुम्ना and पूषालम्बुसा fall at line ends."
   ]
+ },
+ {
+  "n": 60,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "उत्पत्ति-स्थिति-प्रलयाश्च – इति मार्गत्रयम् ।",
+  "scan_page": [
+   61
+  ],
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 61,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "अ-स्थिसंचयं षष्ठ्यधिकं शतत्रयम् अस्त्यस्य प्राणेन संबन्धः ।",
+  "scan_page": [
+   61,
+   62
+  ],
+  "printed_page": "६-७",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphen after अ (end of scan p. 61) kept."
+  ]
+ },
+ {
+  "n": 62,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "काम-क्रोध- लोभ- मोह-मद-मानाह-ङ्काराश्च – इति सप्त बन्धनानि ।",
+  "scan_page": [
+   62
+  ],
+  "printed_page": "७",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphen after मानाह kept; spaces after some hyphens as printed."
+  ]
+ },
+ {
+  "n": 63,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "विवेक- बोधस-न्तोष-हर्ष-पुलक-क्षमोपशम-ध्यान-ज्ञानोत्सव-राग- वैराग्यानन्द-कम्प- मूर्च्छा-विकार- मनो-वासनादीनि प्रकृतिस्वरूपाणि ।",
+  "scan_page": [
+   62
+  ],
+  "printed_page": "७",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphens after बोधस, ज्ञानोत्सव, मनो kept."
+  ]
+ },
+ {
+  "n": 64,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "रोम्णां कोटित्रयं सार्धं ।",
+  "scan_page": [
+   62
+  ],
+  "printed_page": "७",
+  "uncertain": [],
+  "notes": []
  }
 ]
