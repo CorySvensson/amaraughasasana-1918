@@ -196,5 +196,85 @@
   "notes": [
    "The same section title (प्रतिसारणा) is printed again two headings later after गान्धारानन्तरं; both kept as printed."
   ]
+ },
+ {
+  "n": 15,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "प्राणवातेन नीत्वोर्ध्वं कोटरे चन्द्रजां कलाम् । मन्थितां दिव्यजातां च तेन गान्धारकर्मणा ॥",
+  "scan_page": [
+   57
+  ],
+  "printed_page": "2",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 16,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "गान्धारानन्तरं प्रतिसारणा कथ्यते",
+  "scan_page": [
+   57
+  ],
+  "printed_page": "2",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 17,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "नासापश्चिममार्गवाहपवनात्प्राणेऽतिदीर्घीकृते चन्द्राम्बु प्रतिसारणां सुकृतिनः प्राग्घण्टिकायाः पथः । सिञ्चन्कालविशालवह्निवशगं भूत्वा स नाडीशतं तत्कार्यं कुरुते पुनर्नवतनुं जीर्णद्रुमस्कन्धवत् ॥",
+  "scan_page": [
+   57
+  ],
+  "printed_page": "2",
+  "uncertain": [],
+  "notes": [
+   "Crop: passA/crops/p57_v4b.png"
+  ]
+ },
+ {
+  "n": 18,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "प्रोत्क्षिप्तं वृषणस्य गोलकयुगं मध्ये ध्वजं प्रोद्धुजं नित्योर्ध्वे बत शङ्खसारणविधौ वक्रं विधेयं निजम् । सर्वस्थानशरीरबन्धनवशात्स्कन्धोद्धृतानां यथा नाडीनां मुखतः सुधानिधिजलं सिञ्चन्नधो गच्छति ॥",
+  "scan_page": [
+   57,
+   58
+  ],
+  "printed_page": "2-3",
+  "uncertain": [
+   "प्रोद्धुजं: the conjunct after प्रो is read as द्धु; it might be द्भु (प्रोद्भुजं). Crop: passA/crops/p57_proddhujam.png",
+   "नित्योर्ध्वे: besides the reph and e-mātrā there may be an anusvara dot over ध्वे. Crop: passA/crops/p57_nityordhve.png"
+  ],
+  "notes": [
+   "Verse runs over the page break: first half on printed p. 2, second half on p. 3."
+  ]
+ },
+ {
+  "n": 19,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "कर्मान्तरेण शङ्खसारणा कथ्यते",
+  "scan_page": [
+   58
+  ],
+  "printed_page": "3",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 20,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "वृषणाकर्षणं कार्यमथवा शङ्खसारणा । बोधनं चैव कुण्डल्यास्तिष्ठेच्चैवोत्कटासनम् ॥",
+  "scan_page": [
+   58
+  ],
+  "printed_page": "3",
+  "uncertain": [],
+  "notes": []
  }
 ]
