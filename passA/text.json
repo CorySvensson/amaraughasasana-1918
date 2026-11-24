@@ -857,5 +857,78 @@
    "असृक्: the second akṣara is printed in a form that resembles स्ट; read as the type's सृ ligature. Crop: passA/crops/p62_asrk.png"
   ],
   "notes": []
+ },
+ {
+  "n": 65,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "घ्राणरन्ध्रद्वयं लोचनरन्ध्रद्वयं कर्ण-रन्ध्रद्वयं मुखरन्ध्रद्वयम् उत्सर्गरन्ध्रद्वयम्–इति दश द्वाराणि ।",
+  "scan_page": [
+   62
+  ],
+  "printed_page": "7",
+  "uncertain": [],
+  "notes": [
+   "Line-end hyphen after कर्ण kept."
+  ]
+ },
+ {
+  "n": 66,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "अथ दशमद्वारं द्विविधं शुक्रमा-र्गममृतं, कालमार्गश्च–इति ब्रह्मदण्डमूले रविशशिमध्ये भगाकारमस्ति, तस्मादागतब्र-ह्मदण्डाश्रितं पश्चिमलिङ्गमस्ति, पश्चिमशब्देन स्थानमस्ति, तस्य मध्ये लिङ्गाकारमस्ति ।",
+  "scan_page": [
+   62
+  ],
+  "printed_page": "7",
+  "uncertain": [],
+  "notes": [
+   "Line-end hyphens after शुक्रमा (the reph of र्ग stands on the next line) and तस्मादागतब्र kept."
+  ]
+ },
+ {
+  "n": 67,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "अत्र पुरुषाणां रेतोमार्गः स्त्रीणां रजोमार्गः, सहैव तेन ब्रह्मदण्डरेखाश्रितपुष्पसमये सर्व-व्यापकनाडीसमूहागतं कामिनीरजः स्रवति ।",
+  "scan_page": [
+   62,
+   63
+  ],
+  "printed_page": "7-8",
+  "uncertain": [],
+  "notes": [
+   "Line-end hyphen after सर्व (page break) kept."
+  ]
+ },
+ {
+  "n": 68,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "तत्रैव कामविषहरनिरञ्जनानां संयोगं बीज-पातात् आनन्दागमः प्रलयकाल-विषकालयोः कर्ता निरञ्जनश्च इति ।",
+  "scan_page": [
+   63
+  ],
+  "printed_page": "8",
+  "uncertain": [],
+  "notes": [
+   "Line-end hyphen after बीज kept."
+  ]
+ },
+ {
+  "n": 69,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "शक्तित्रयविनिर्भिन्ने चित्ते बीजनिरञ्जनात् । वज्रपूजापदानन्दं यः करोति स मन्मथः ॥",
+  "scan_page": [
+   63
+  ],
+  "printed_page": "8",
+  "uncertain": [
+   "बीज: in the small verse type the inner stroke distinguishing ब from व is faint; read ब. Crop: passA/crops/p63_bija.png"
+  ],
+  "notes": [
+   "Verses on this page are set in smaller type, indented, between prose paragraphs."
+  ]
  }
 ]
