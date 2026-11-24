@@ -467,5 +467,69 @@
   "notes": [
    "Second line repeats the first line of the previous verse, as printed."
   ]
+ },
+ {
+  "n": 35,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "शब्दब्रह्मणि निष्णातः परं ब्रह्माधिगच्छति । अन्यत्सर्वं परित्यज्य शब्दब्रह्म सदाभ्यसेत् ॥",
+  "scan_page": [
+   59
+  ],
+  "printed_page": "४",
+  "uncertain": [],
+  "notes": [
+   "Two spaces printed after परं (normalised)."
+  ]
+ },
+ {
+  "n": 36,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "स्वसंवेद्यमसंवेद्यं शब्दब्रह्म द्विधा स्थितम् । चिनोति प्रथमः शब्दश्चिञ्चिनोति द्वितीयकः ॥",
+  "scan_page": [
+   59
+  ],
+  "printed_page": "४",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 37,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "विवरश्च तृतीयः स्याच्छङ्खशब्दश्चतुर्थकः । पञ्चमो मेघनिर्घोषः षष्ठमेतदुदीरणम् ॥",
+  "scan_page": [
+   59
+  ],
+  "printed_page": "४",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 38,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "सप्तमं कांस्यतालाख्यं मेघशब्दस्तथाष्टमम् । नवमोऽप्यग्निदाहश्च दशमो दुन्दुभिस्वनः ॥",
+  "scan_page": [
+   60
+  ],
+  "printed_page": "५",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 39,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "अनाहतनिनादोऽयं पवनान्तविनिर्गतः । ध्वनितेन विना यस्तु नादश्चैवमपण्डितः ॥",
+  "scan_page": [
+   60
+  ],
+  "printed_page": "५",
+  "uncertain": [],
+  "notes": [
+   "Crop: passB/crops/p60_nadascaiva.png"
+  ]
  }
 ]
