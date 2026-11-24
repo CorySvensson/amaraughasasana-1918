@@ -1,0 +1,1606 @@
+[
+ {
+  "n": 1,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "अमरौघशासनम् ।",
+  "scan_page": [
+   50
+  ],
+  "printed_page": null,
+  "uncertain": [],
+  "notes": [
+   "Sanskrit title page, main title in large type. Above it on the same page: series line and volume number (not transcribed)."
+  ]
+ },
+ {
+  "n": 2,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "श्रीमन्महामाहेश्वराचार्यवर्य-श्रीसिद्धगोरक्षनाथविरचितम् ।",
+  "scan_page": [
+   50
+  ],
+  "printed_page": null,
+  "uncertain": [],
+  "notes": [
+   "Sanskrit title page, author line. The editor/publication lines below it are not transcribed."
+  ]
+ },
+ {
+  "n": 3,
+  "printed_number": null,
+  "kind": "other",
+  "deva": "ॐ श्रीमदमृतमूर्तये शंकराय नमः",
+  "scan_page": [
+   56
+  ],
+  "printed_page": null,
+  "uncertain": [],
+  "notes": [
+   "Invocation at the head of the text page, small type; a raised dot is printed after ॐ (not transcribed). Crop: passB/crops/p56_om.png"
+  ]
+ },
+ {
+  "n": 4,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "अथ",
+  "scan_page": [
+   56
+  ],
+  "printed_page": null,
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 5,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "अमरौघशासनम् ।",
+  "scan_page": [
+   56
+  ],
+  "printed_page": null,
+  "uncertain": [],
+  "notes": [
+   "Large-type title at start of text."
+  ]
+ },
+ {
+  "n": 6,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "श्रीगोरक्षनाथसिद्धविरचितम् ।",
+  "scan_page": [
+   56
+  ],
+  "printed_page": null,
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 7,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "ऊर्ध्वशक्तिनिपाताच्च तथाधःशक्तिकुञ्चनात् । मध्यशक्तिप्रबोधेन जायते परमं सुखम् ॥",
+  "scan_page": [
+   56
+  ],
+  "printed_page": null,
+  "uncertain": [],
+  "notes": [
+   "Unnumbered verse. Crop: passB/crops/p56_prabodhena.png"
+  ]
+ },
+ {
+  "n": 8,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "ऊर्ध्वशक्तिनिपातः कन्दचतुष्टयेन ज्ञायते ।",
+  "scan_page": [
+   56
+  ],
+  "printed_page": null,
+  "uncertain": [],
+  "notes": [
+   "Printed in larger bold type as a section statement."
+  ]
+ },
+ {
+  "n": 9,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "यच्चन्द्रप्रभवं वराम्बरगतं यल्लिङ्गसंज्ञं जलं स प्राणस्तदधः स्थिरं च कमलं धत्ते मुखोर्ध्वं हृदि । वद्ध्वा कुम्भकमात्मगाढरचितं तद्ब्रह्मनाडीगतं ह्यानेतुं वदने षडध्वगकला सैवंविधा सारणा ॥",
+  "scan_page": [
+   56
+  ],
+  "printed_page": null,
+  "uncertain": [],
+  "notes": [
+   "Unnumbered verse.",
+   "sic: printed वद्ध्वा (expected बद्ध्वा); the initial letter has no ba-stroke. Crop: passB/crops/p56_vaddhva.png"
+  ]
+ },
+ {
+  "n": 10,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "षडध्वगा कथ्यते",
+  "scan_page": [
+   56
+  ],
+  "printed_page": null,
+  "uncertain": [],
+  "notes": [
+   "Bold heading, no daṇḍa."
+  ]
+ },
+ {
+  "n": 11,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "घण्टाकोटिकपोलकोटरकुटीजिह्वाग्रमध्याश्रया-च्छङ्खिन्यागतराजदन्तविवरं प्रान्तोर्ध्ववक्रेण यत् । संप्राप्तं हनुरन्ध्रमूलविधिना यच्चन्द्रतोयं मुखे तत्सर्वं रविकालरूपसदने रक्षेत्परा सारणा ॥",
+  "scan_page": [
+   56
+  ],
+  "printed_page": null,
+  "uncertain": [],
+  "notes": [
+   "Unnumbered verse; line-break hyphen after -मध्याश्रया kept."
+  ]
+ },
+ {
+  "n": 12,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "कर्मान्तरेण परा सारणा कथ्यते",
+  "scan_page": [
+   57
+  ],
+  "printed_page": "२",
+  "uncertain": [],
+  "notes": [
+   "Bold heading, no daṇḍa."
+  ]
+ },
+ {
+  "n": 13,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "नृत्यन्नित्योर्ध्वजिह्वो यदि पिबति पुमान्वक्रधारामृतौघं सुस्वादं शीतलाङ्गं दुरितभयहरं क्षुत्पिपासाविनाशि । पिण्डस्थैर्यं यदस्माद्भवति वत महामृत्युरोगा द्रवन्ते दौर्भाग्यं याति नाशं हरति विषजरां याति काले भ्रमित्वा ॥",
+  "scan_page": [
+   57
+  ],
+  "printed_page": "२",
+  "uncertain": [
+   "वत: initial letter read as व (no ba-stroke seen); alternative बत"
+  ],
+  "notes": [
+   "sic: printed वत (expected बत).",
+   "No space printed before final ॥ (normalised per convention). Crops: passB/crops/p57_pibati.png, passB/crops/p57_yadasmad_zoom.png"
+  ]
+ },
+ {
+  "n": 14,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "सारणानन्तरं सारणा कथ्यते",
+  "scan_page": [
+   57
+  ],
+  "printed_page": "२",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 15,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "जिह्वाग्रं त्वथ राजदन्तविवरं नीत्वा ततो घण्टिकां संस्थाप्य प्रतिजिह्वपर्व शशिनो मार्गे कलां च क्षिपेत् । एवंसारणिके पतन्ति च सुधाधाराः पुनः षण्मुख-गान्धाराप्यथ तत्कलापमथनं नाडीमुखोज्जृम्भणम् ॥",
+  "scan_page": [
+   57
+  ],
+  "printed_page": "२",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphen after षण्मुख kept."
+  ]
+ },
+ {
+  "n": 16,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "सारणानन्तरं प्रतिसारणा कथ्यते",
+  "scan_page": [
+   57
+  ],
+  "printed_page": "२",
+  "uncertain": [],
+  "notes": [
+   "Crop: passB/crops/p57_heading_pratisarana.png"
+  ]
+ },
+ {
+  "n": 17,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "प्राणवातेन नीत्वोर्ध्वं कोटरे चन्द्रजां कलाम् । मन्थितां दिव्यजातां च तेन गान्धारकर्मणा ॥",
+  "scan_page": [
+   57
+  ],
+  "printed_page": "२",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 18,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "गान्धारानन्तरं प्रतिसारणा कथ्यते",
+  "scan_page": [
+   57
+  ],
+  "printed_page": "२",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 19,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "नासापश्चिममार्गवाह्पवनात्प्राणेऽतिदीर्घीकृते चन्द्राम्बु प्रतिसारणां सुकृतिनः प्राग्घण्टिकायाः पथः । सिञ्चन्कालविशालवह्निवशगं भूत्वा स नाडीशतं तत्कार्यं कुरुते पुनर्नवतनुं जीर्णद्रुमस्कन्धवत् ॥",
+  "scan_page": [
+   57
+  ],
+  "printed_page": "२",
+  "uncertain": [],
+  "notes": [
+   "वाह् printed with virama under ह. Crops: passB/crops/p57_nasapascima.png, passB/crops/p57_sincan.png"
+  ]
+ },
+ {
+  "n": 20,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "प्रतिसारणानन्तरं शङ्खसारणा कथ्यते",
+  "scan_page": [
+   57
+  ],
+  "printed_page": "२",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 21,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "प्रोत्क्षिप्तं वृषणस्य गोलकयुगं मध्ये ध्वजं प्रोद्धुजं नित्योर्ध्वे वत शङ्खसारणविधौ वक्रं विधेयं निजम् । सर्वस्थानशरीरबन्धनवशात्स्कन्धोद्धृतानां यथा नाडीनां मुखतः सुधानिधिजलं सिञ्चन्नधो गच्छति ॥",
+  "scan_page": [
+   57,
+   58
+  ],
+  "printed_page": "२-३",
+  "uncertain": [
+   "प्रोद्धुजं: conjunct unclear at line end; alternative प्रोद्ध्वजं",
+   "नित्योर्ध्वं: vowel sign above ध्व may be े; alternative नित्योर्ध्वे"
+  ],
+  "notes": [
+   "Verse runs over from scan p. 57 to p. 58.",
+   "sic: printed वत (expected बत); no ba-stroke seen. Crop: passB/crops/p57_protksipta.png",
+   "Established text: compare/decisions.tsv d006 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
+  ],
+  "decisions": [
+   "d006"
+  ]
+ },
+ {
+  "n": 22,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "कर्मान्तरेण शङ्खसारणा कथ्यते",
+  "scan_page": [
+   58
+  ],
+  "printed_page": "३",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 23,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "वृषणाकर्षणं कार्यमथवा शङ्खसारणा । बोधनं चैव कुण्डल्यास्तिष्ठेच्चैवोत्कटासनम् ॥",
+  "scan_page": [
+   58
+  ],
+  "printed_page": "३",
+  "uncertain": [],
+  "notes": [
+   "Crop: passB/crops/p58_vodhanam.png (ba-stroke visible)"
+  ]
+ },
+ {
+  "n": 24,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "शङ्खसारणानन्तरं महासारणा कथ्यते",
+  "scan_page": [
+   58
+  ],
+  "printed_page": "३",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 25,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "पश्चादासनशुद्धवातनिकरानादाय कण्ठत्रणात् संस्थाप्या रविमण्डले तु भुजगी संभूतनाडीत्रयात् । देवी मध्यपथोदिता प्रकुरुते कम्पं ततो मूर्च्छनां दूराकर्षणदर्शनं श्रुतिगणांश्चान्या महासारणा ॥",
+  "scan_page": [
+   58
+  ],
+  "printed_page": "३",
+  "uncertain": [
+   "कण्ठत्रणात्: cluster looks like त्र; alternative व्र (कण्ठव्रणात्)"
+  ],
+  "notes": [
+   "Two spaces printed before कण्ठ… (normalised). Crop: passB/crops/p58_kanthavranat.png"
+  ]
+ },
+ {
+  "n": 26,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "कर्मान्तरेण महासारणा कथ्यते",
+  "scan_page": [
+   58
+  ],
+  "printed_page": "३",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 27,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "आधाराम्बुजकोशकन्दभुजगी संभूय नाडीत्रयात् चन्द्रार्कोद्भवनाडिकोर्ध्वयुगलं चाद्वैतपथ्यागतम् । तत्रैवाङ्गुलिभिर्निपीड्य क्रमशः शान्तिं मनो मारुतं चन्द्रो याति रविं ततश्च भुवने तुल्या महासारणा ॥",
+  "scan_page": [
+   58
+  ],
+  "printed_page": "३",
+  "uncertain": [],
+  "notes": [
+   "शान्ति printed without anusvara. Crop: passB/crops/p58_shanti.png",
+   "Established text: compare/decisions.tsv d007 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
+  ],
+  "decisions": [
+   "d007"
+  ]
+ },
+ {
+  "n": 28,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "सूर्यान्तः शशिवीचिदन्तवदन[ने]प्रान्तप्लवौघोरगी संप्राप्ते पवनातिसङ्गहरणे क्षिप्रं ततो धाविता । श्रीमन्मध्यपथान्ततो विदधती कम्पादि कोपान्विता तस्यैवाश्रययायिनोऽपि शशिनो दत्ता सुधा संमता ॥",
+  "scan_page": [
+   58
+  ],
+  "printed_page": "३",
+  "uncertain": [
+   "सङ्गहरणे: cluster read as ङ्ग; could be ङ्ग्र"
+  ],
+  "notes": [
+   "Inline bracketed editorial reading [ने] printed. Crop: passB/crops/p58_suryanta.png"
+  ]
+ },
+ {
+  "n": 29,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "आदौ शोषणिकोऽत्र सारणमतः कार्यं महासारणं कर्तव्यं प्रतिसारणं च गुरुणा निर्दिष्टमार्गं क्रमात् । पश्चादेव च शङ्खसारणविधौ कार्यं महासारणं संमूर्च्छा वितताकृतिः प्रतिदिनं वेलात्रयं दीयताम् ॥",
+  "scan_page": [
+   58
+  ],
+  "printed_page": "३",
+  "uncertain": [],
+  "notes": [
+   "Crop: passB/crops/p58_nirdishta.png"
+  ]
+ },
+ {
+  "n": 30,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "आकुञ्च्यागजकामरूपमचलं बन्धत्वजातं तनौ नात्यूर्ध्वे चतुरङ्गुलाग्रविदिते स्थाने हृदा प्राणिते । दन्तैर्बन्धुरिते च वातयुगले प्रश्लेषणाश्लेषणात् नाभिग्रन्थिविमोक्षपातसहजे मार्गे मनःसिद्धयः ॥",
+  "scan_page": [
+   59
+  ],
+  "printed_page": "४",
+  "uncertain": [
+   "नात्यूर्ध्वे: a dot after the repha may be an anusvara (नात्यूर्ध्वें)"
+  ],
+  "notes": [
+   "Crop: passB/crops/p59_natyurdhve.png"
+  ]
+ },
+ {
+  "n": 31,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "दूराकारविसर्पिते च पवने नाभेश्च मार्गस्थिते बन्धेषु त्रिषु सत्सु सोऽपि शिथिले मध्यप्रबोधे सति । क्षिप्रं च ध्रियते द्विपीठमरुतोऽप्यूर्ध्वक्रमाकर्षणे संयुक्तो गतिचित्तशोषणमतः प्राप्येऽनिले तिष्ठति ॥",
+  "scan_page": [
+   59
+  ],
+  "printed_page": "४",
+  "uncertain": [],
+  "notes": [
+   "sic: printed विसर्पिंते (expected विसर्पिते); anusvara printed with the repha. Crop: passB/crops/p59_visarpite.png",
+   "Established text: compare/decisions.tsv d008 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
+  ],
+  "decisions": [
+   "d008"
+  ]
+ },
+ {
+  "n": 32,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "मूले मूलोर्ध्वचक्रे वृषणकुलतले वह्निमातङ्गकूले कम्पक्षोभभ्रमाढ्ये ध्वनितपरिचयं घर्मपातोर्ध्वरोम । भूमित्यागं कवित्वं परपुरविशनं वश्यमाकर्षणं च ह्येवं वा चेतनाप्ता प्रभवति निखिला खेचरत्वप्रतिष्ठा ॥",
+  "scan_page": [
+   59
+  ],
+  "printed_page": "४",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 33,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "द्वे ब्रह्मणी वेदितव्ये शब्दब्रह्म परं च तत् । हृदये परमे धाम्नि मध्ये तु रविचन्द्रमाः ॥",
+  "scan_page": [
+   59
+  ],
+  "printed_page": "४",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 34,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "नादं तु तं गृहीत्वा च चैतन्यं तत्र योजयेत् । द्वे ब्रह्मणी वेदितव्ये शब्दब्रह्म परं च तत् ॥",
+  "scan_page": [
+   59
+  ],
+  "printed_page": "४",
+  "uncertain": [],
+  "notes": [
+   "Second line repeats the first line of the previous verse, as printed."
+  ]
+ },
+ {
+  "n": 35,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "शब्दब्रह्मणि निष्णातः परं ब्रह्माधिगच्छति । अन्यत्सर्वं परित्यज्य शब्दब्रह्म सदाभ्यसेत् ॥",
+  "scan_page": [
+   59
+  ],
+  "printed_page": "४",
+  "uncertain": [],
+  "notes": [
+   "Two spaces printed after परं (normalised)."
+  ]
+ },
+ {
+  "n": 36,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "स्वसंवेद्यमसंवेद्यं शब्दब्रह्म द्विधा स्थितम् । चिनोति प्रथमः शब्दश्चिञ्चिनोति द्वितीयकः ॥",
+  "scan_page": [
+   59
+  ],
+  "printed_page": "४",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 37,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "विवरश्च तृतीयः स्याच्छङ्खशब्दश्चतुर्थकः । पञ्चमो मेघनिर्घोषः षष्ठमेतदुदीरणम् ॥",
+  "scan_page": [
+   59
+  ],
+  "printed_page": "४",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 38,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "सप्तमं कांस्यतालाख्यं मेघशब्दस्तथाष्टमम् । नवमोऽप्यग्निदाहश्च दशमो दुन्दुभिस्वनः ॥",
+  "scan_page": [
+   60
+  ],
+  "printed_page": "५",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 39,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "अनाहतनिनादोऽयं पवनान्तविनिर्गतः । ध्वनितेन विना यस्तु नादश्चैवमपण्डितः ॥",
+  "scan_page": [
+   60
+  ],
+  "printed_page": "५",
+  "uncertain": [],
+  "notes": [
+   "Crop: passB/crops/p60_nadascaiva.png"
+  ]
+ },
+ {
+  "n": 40,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "चिनोति रसमुद्धृत्य चिञ्चिनोति भगाश्रितम् । विरसांशेन संप्राप्तं मेघशब्देन चाविशेत् ॥",
+  "scan_page": [
+   60
+  ],
+  "printed_page": "५",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 41,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "मज्जां पतति निर्घोषः संस्थितोदधिभीषणः । कांस्यताले नभःशब्दः प्राणमेघध्वनिः क्रमात् ॥",
+  "scan_page": [
+   60
+  ],
+  "printed_page": "५",
+  "uncertain": [],
+  "notes": [
+   "Crop: passB/crops/p60_majjam.png"
+  ]
+ },
+ {
+  "n": 42,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "जीवश्चैवाग्निदाहः स्यान्मोक्षः समरसो भवेत् । विशुद्धमित्थमात्मानं पश्येत चात्मनात्मनि ॥",
+  "scan_page": [
+   60
+  ],
+  "printed_page": "५",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 43,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "प्रथमे जनवात्सल्यं द्वितीये रोगनाशनम् । तृतीयेन कवित्वं च दूराकर्षं चतुर्थके ॥",
+  "scan_page": [
+   60
+  ],
+  "printed_page": "५",
+  "uncertain": [],
+  "notes": [
+   "Crop: passB/crops/p60_durakarsa.png"
+  ]
+ },
+ {
+  "n": 44,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "पञ्चमे वाचि कामित्वं षष्ठे भूमिं परित्यजेत् । सप्तमे दूरमालोक्य चाष्टमे वज्रवद्भवेत् ॥",
+  "scan_page": [
+   60
+  ],
+  "printed_page": "५",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 45,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "नवमे स्फुरते कायो दशमे सामरस्यकम् । पृथ्वीमध्ये भवेत्पृथ्वी चापामापस्तथैव च ॥",
+  "scan_page": [
+   60
+  ],
+  "printed_page": "५",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 46,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "तेजोमध्ये भवेत्तेजो वायुर्वायौ प्रलीयते । आकाशे लीयते सर्वः सतत्त्वः पिण्डसंग्रहः ॥",
+  "scan_page": [
+   60
+  ],
+  "printed_page": "५",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 47,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "अनाहतो दिवारात्रौ ध्वनते तु धनञ्जयः । तत्रारूढो यदा योगी प्राप्नुयात्परमं पदम् ॥",
+  "scan_page": [
+   60
+  ],
+  "printed_page": "५",
+  "uncertain": [],
+  "notes": [
+   "Followed by a short horizontal rule; the prose part (larger type) begins after it."
+  ]
+ },
+ {
+  "n": 48,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "अयं प्रकृतिभेदः, पृथ्वी आपः तेजः वायुः आकाशश्च–इति शरीरे पञ्च गुणाः महाभूतानि भवन्ति, तत्रैव तानि पञ्चविधानि भवन्ति ।",
+  "scan_page": [
+   60,
+   61
+  ],
+  "printed_page": "५-६",
+  "uncertain": [],
+  "notes": [
+   "Prose in larger type, runs over to scan p. 61. Dash printed as a short rule; transcribed –.",
+   "Established text: compare/decisions.tsv d009 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
+  ],
+  "decisions": [
+   "d009"
+  ]
+ },
+ {
+  "n": 49,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "अस्थि मांसं त्वक् नाडी रोमाणि इति पञ्च-गुणा पृथिवी ।",
+  "scan_page": [
+   61
+  ],
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphen after पञ्च kept. Wide spaces in the justified line normalised."
+  ]
+ },
+ {
+  "n": 50,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "लालामूत्रास्रुनिःस्वेदप्रस्वेदाः–इति पञ्चगुणा आपः ।",
+  "scan_page": [
+   61
+  ],
+  "printed_page": "६",
+  "uncertain": [
+   "स्रु: cluster read as स्+र+उ; alternative स्नु"
+  ],
+  "notes": [
+   "Crop: passB/crops/p61_lalamutra.png",
+   "Established text: compare/decisions.tsv d010 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
+  ],
+  "decisions": [
+   "d010"
+  ]
+ },
+ {
+  "n": 51,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "क्षुधा तृष्णा निद्रा आलस्यं कान्तिश्च–इति पञ्चगुणं तेजः ।",
+  "scan_page": [
+   61
+  ],
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": [
+   "Established text: compare/decisions.tsv d011 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
+  ],
+  "decisions": [
+   "d011"
+  ]
+ },
+ {
+  "n": 52,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "धावनं वल्गनम् आकुञ्चनं प्रसारणं निरोधश्च–इति पञ्चगुणो वायुः ।",
+  "scan_page": [
+   61
+  ],
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": [
+   "Established text: compare/decisions.tsv d012 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
+  ],
+  "decisions": [
+   "d012"
+  ]
+ },
+ {
+  "n": 53,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "रागो द्वेषो लज्जा भयं मोहश्च–इति पञ्चगुण आकाशः–इति पञ्चगुणालङ्कृतानि पञ्चतत्त्वानि ।",
+  "scan_page": [
+   61
+  ],
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": [
+   "Established text: compare/decisions.tsv d013, d014 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
+  ],
+  "decisions": [
+   "d013",
+   "d014"
+  ]
+ },
+ {
+  "n": 54,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "शब्दः स्पर्शः रसः रूपं गन्धश्च–इति पञ्च भूतगुणाः ।",
+  "scan_page": [
+   61
+  ],
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": [
+   "Established text: compare/decisions.tsv d015 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
+  ],
+  "decisions": [
+   "d015"
+  ]
+ },
+ {
+  "n": 55,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "शृङ्गारादिनवनाट्यरसाः इति हास्यादिभावाः शृङ्गारादीनाम् ।",
+  "scan_page": [
+   61
+  ],
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": [
+   "शृ is printed with the old ligature form (श with a ṛ hook resembling श्ट); transcribed शृ."
+  ]
+ },
+ {
+  "n": 56,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "कटुक-तिक्त-कषायाम्लमधुर-लवणाश्च–इति षट् आस्वादाः ।",
+  "scan_page": [
+   61
+  ],
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphen after मधुर kept.",
+   "Established text: compare/decisions.tsv d016 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
+  ],
+  "decisions": [
+   "d016"
+  ]
+ },
+ {
+  "n": 57,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "शुभमशुभं च–इति कर्मद्वयम् ।",
+  "scan_page": [
+   61
+  ],
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": [
+   "Established text: compare/decisions.tsv d017 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
+  ],
+  "decisions": [
+   "d017"
+  ]
+ },
+ {
+  "n": 58,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "प्राणापान-समानो-दान-व्याना, नाग-कूर्म-कृकर-देवदत्त-धनञ्ज-याश्च–इति दश वाताः ।",
+  "scan_page": [
+   61
+  ],
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphens after समानो and धनञ्ज kept.",
+   "sic: printed व्याना, (expected व्यानाः); no visarga seen before the comma.",
+   "कृ printed with the old ṛ ligature.",
+   "Established text: compare/decisions.tsv d018 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
+  ],
+  "decisions": [
+   "d018"
+  ]
+ },
+ {
+  "n": 59,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इडा-पिङ्गला-सुषुम्ना-गान्धारी-हस्तिजिह्वा-यशस्विनी-पूषालम्बुसा-कुहू-शङ्खिनीप्रभृतयः द्वासप्ततिर्नाडीसहस्राणि ।",
+  "scan_page": [
+   61
+  ],
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": [
+   "Spaces after some hyphens kept as printed. Hyphens after सुषुम्ना and पूषालम्बुसा fall at line ends.",
+   "Established text: compare/decisions.tsv d019 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
+  ],
+  "decisions": [
+   "d019"
+  ]
+ },
+ {
+  "n": 60,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "उत्पत्ति-स्थिति-प्रलयाश्च–इति मार्गत्रयम् ।",
+  "scan_page": [
+   61
+  ],
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": [
+   "Established text: compare/decisions.tsv d020 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
+  ],
+  "decisions": [
+   "d020"
+  ]
+ },
+ {
+  "n": 61,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "अ-स्थिसंचयं षष्ठ्यधिकं शतत्रयम् अस्त्यस्य प्राणेन संबन्धः ।",
+  "scan_page": [
+   61,
+   62
+  ],
+  "printed_page": "६-७",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphen after अ (end of scan p. 61) kept."
+  ]
+ },
+ {
+  "n": 62,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "काम-क्रोध-लोभ-मोह-मद-मानाह-ङ्काराश्च–इति सप्त बन्धनानि ।",
+  "scan_page": [
+   62
+  ],
+  "printed_page": "७",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphen after मानाह kept; spaces after some hyphens as printed.",
+   "Established text: compare/decisions.tsv d021 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
+  ],
+  "decisions": [
+   "d021"
+  ]
+ },
+ {
+  "n": 63,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "विवेक-बोधस-न्तोष-हर्ष-पुलक-क्षमोपशम-ध्यान-ज्ञानोत्सव-राग-वैराग्यानन्द-कम्प-मूर्च्छा-विकार-मनो-वासनादीनि प्रकृतिस्वरूपाणि ।",
+  "scan_page": [
+   62
+  ],
+  "printed_page": "७",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphens after बोधस, ज्ञानोत्सव, मनो kept.",
+   "Established text: compare/decisions.tsv d022 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
+  ],
+  "decisions": [
+   "d022"
+  ]
+ },
+ {
+  "n": 64,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "रोम्णां कोटित्रयं सार्धं ।",
+  "scan_page": [
+   62
+  ],
+  "printed_page": "७",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 65,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "वात-पित्त-श्लेष्माण–इति प्रकृतित्रयम् ।",
+  "scan_page": [
+   62
+  ],
+  "printed_page": "७",
+  "uncertain": [],
+  "notes": [
+   "sic: printed श्लेष्माण (expected श्लेष्माणः). Crop: passB/crops/p62_sardham_slesmana.png",
+   "Established text: compare/decisions.tsv d023 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
+  ],
+  "decisions": [
+   "d023"
+  ]
+ },
+ {
+  "n": 66,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "वातः प्राणप्रकृतिः, पित्तं हुताशनोद्भूतं, श्लेष्मा निरोधात् भवति ।",
+  "scan_page": [
+   62
+  ],
+  "printed_page": "७",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 67,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "त्वक् असृक् मांसं मेदः अस्थि मज्जा शुक्रं प्राणो जीवः शक्तिः–इति दश धातवः ।",
+  "scan_page": [
+   62
+  ],
+  "printed_page": "७",
+  "uncertain": [],
+  "notes": [
+   "असृक् printed with the old ṛ ligature.",
+   "Established text: compare/decisions.tsv d024 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
+  ],
+  "decisions": [
+   "d024"
+  ]
+ },
+ {
+  "n": 68,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "घ्राणरन्ध्रद्वयं लोचनरन्ध्रद्वयं कर्ण-रन्ध्रद्वयं मुखरन्ध्रद्वयम् उत्सर्गरन्ध्रद्वयम्–इति दश द्वाराणि ।",
+  "scan_page": [
+   62
+  ],
+  "printed_page": "७",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphen after कर्ण kept.",
+   "Established text: compare/decisions.tsv d025 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
+  ],
+  "decisions": [
+   "d025"
+  ]
+ },
+ {
+  "n": 69,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "अथ दशमद्वारं द्विविधं शुक्रमा-र्गममृतं, कालमार्गश्च–इति ब्रह्मदण्डमूले रविशशिमध्ये भगाकारमस्ति, तस्मादागतब्र-ह्मदण्डाश्रितं पश्चिमलिङ्गमस्ति, पश्चिमशब्देन स्थानमस्ति, तस्य मध्ये लिङ्गाकारमस्ति ।",
+  "scan_page": [
+   62
+  ],
+  "printed_page": "७",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphens after शुक्रमा and तस्मादागतब्र kept.",
+   "Established text: compare/decisions.tsv d026 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
+  ],
+  "decisions": [
+   "d026"
+  ]
+ },
+ {
+  "n": 70,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "अत्र पुरुषाणां रेतोमार्गः स्त्रीणां रजोमार्गः, सहैव तेन ब्रह्मदण्डरेखाश्रितपुष्पसमये सर्व-व्यापकनाडीसमूहागतं कामिनीरजः स्रवति ।",
+  "scan_page": [
+   62,
+   63
+  ],
+  "printed_page": "७-८",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphen after सर्व (end of scan p. 62) kept. Wide justified spaces normalised."
+  ]
+ },
+ {
+  "n": 71,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "तत्रैव कामविषहरनिरञ्जनानां संयोगं बीज-पातात् आनन्दागमः प्रलयकाल-विषकालयोः कर्ता निरञ्जनश्च इति ।",
+  "scan_page": [
+   63
+  ],
+  "printed_page": "८",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphen after बीज kept."
+  ]
+ },
+ {
+  "n": 72,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "शक्तित्रयविनिर्भिन्ने चित्ते बीजनिरञ्जनात् । वज्रपूजापदानन्दं यः करोति स मन्मथः ॥",
+  "scan_page": [
+   63
+  ],
+  "printed_page": "८",
+  "uncertain": [],
+  "notes": [
+   "बीज printed with the ba-stroke faint; read as ब."
+  ]
+ },
+ {
+  "n": 73,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "चित्ते तृप्ते मनोमुक्तिरूर्ध्वमार्गाश्रितेऽनले । उदानचलितं रेतो मृत्युरेखाविषं विदुः ॥",
+  "scan_page": [
+   63
+  ],
+  "printed_page": "८",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 74,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "चित्तमध्ये भवेद्यस्तु बालाग्रशतधाश्रये । नानाभावविनिर्मुक्तः स च प्रोक्तो निरञ्जनः ॥",
+  "scan_page": [
+   63
+  ],
+  "printed_page": "८",
+  "uncertain": [
+   "बालाग्र: initial letter faint; alternative वालाग्र"
+  ],
+  "notes": []
+ },
+ {
+  "n": 75,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "निरञ्जनाश्रिता शक्तिः सूक्ष्मशक्त्या तयाश्रितम् । मनस्याश्रयतामेति ज्ञेयं शक्तित्रयं तु तत् ॥",
+  "scan_page": [
+   63
+  ],
+  "printed_page": "८",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 76,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "शक्तित्रयोद्भवं बीजं बीजात्कामो विषं ततः । कामः सृष्टितया प्रोक्तो विषं मृत्युपदं भवेत् ॥",
+  "scan_page": [
+   63
+  ],
+  "printed_page": "८",
+  "uncertain": [],
+  "notes": [
+   "सृ printed with the old ṛ ligature."
+  ]
+ },
+ {
+  "n": 77,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "किं बहुना, काम-विषहर-निरञ्जनानां ब्रह्म-दण्डमूलाङ्कुरे निवासः एभिर्यदमुखो [एभि-र्यदा मुक्तिः स] मोक्षः भस्मीभूतस्य देहस्य पुनरागमनकार्यं नास्ति ।",
+  "scan_page": [
+   63
+  ],
+  "printed_page": "८",
+  "uncertain": [],
+  "notes": [
+   "Inline bracketed editorial reading printed as [एभि-र्यदा मुक्तिः स]; line-break hyphens after ब्रह्म and एभि kept.",
+   "कार्यं printed with the combined repha-anusvara sign. Crops: passB/crops/p63_ebhiryad.png, passB/crops/p63_karyam.png"
+  ]
+ },
+ {
+  "n": 78,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "अहो मूर्खता लो-कस्य, केचिद्वदन्ति–शुभाशुभकर्मविच्छेदनं मोक्षः ।",
+  "scan_page": [
+   63
+  ],
+  "printed_page": "८",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphen after लो kept.",
+   "Established text: compare/decisions.tsv d028 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
+  ],
+  "decisions": [
+   "d028"
+  ]
+ },
+ {
+  "n": 79,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "केचिद्वदन्ति–वेदपाठाश्रितो मोक्षः ।",
+  "scan_page": [
+   63
+  ],
+  "printed_page": "८",
+  "uncertain": [],
+  "notes": [
+   "Established text: compare/decisions.tsv d029 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
+  ],
+  "decisions": [
+   "d029"
+  ]
+ },
+ {
+  "n": 80,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "केचिद्वदन्ति–निरालम्बनलक्षणो मोक्षः ।",
+  "scan_page": [
+   63
+  ],
+  "printed_page": "८",
+  "uncertain": [],
+  "notes": [
+   "मो of मोक्षः is damaged type (looks like स्लो); read मो. Crop: passB/crops/p63_moksah.png",
+   "Established text: compare/decisions.tsv d030 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
+  ],
+  "decisions": [
+   "d030"
+  ]
+ },
+ {
+  "n": 81,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "के-चिद्वदन्ति–ध्यानकलाकरणसंबद्धप्रयोगसंभ-वेन रूपबिन्दुनादचैतन्यपिण्डाकाशलक्षणो मोक्षः ।",
+  "scan_page": [
+   63,
+   64
+  ],
+  "printed_page": "८-९",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphens after के (end of scan p. 63) and संभ kept.",
+   "Established text: compare/decisions.tsv d031 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
+  ],
+  "decisions": [
+   "d031"
+  ]
+ },
+ {
+  "n": 82,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "केचिद्वदन्ति–पूजापूजकमद्यमांसा-दिसुरतप्रसङ्गसानन्दलक्षणो मोक्षः ।",
+  "scan_page": [
+   64
+  ],
+  "printed_page": "९",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphen after मांसा kept.",
+   "Established text: compare/decisions.tsv d032 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
+  ],
+  "decisions": [
+   "d032"
+  ]
+ },
+ {
+  "n": 83,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "केचिद्व-दन्ति–मूलकन्दोल्लासितकुण्डलिनीसंचारल-क्षणो मोक्षः ।",
+  "scan_page": [
+   64
+  ],
+  "printed_page": "९",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphens after केचिद्व and संचारल kept.",
+   "Established text: compare/decisions.tsv d033 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
+  ],
+  "decisions": [
+   "d033"
+  ]
+ },
+ {
+  "n": 84,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "केचिद्वदन्ति–सुसमदृष्टिनिपा-तलक्षणो मोक्षः, इत्येवंविधभावनाश्रितल-क्षणो मोक्षो न भवति ।",
+  "scan_page": [
+   64
+  ],
+  "printed_page": "९",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphens after निपा and श्रितल kept. दृ printed with the old ṛ ligature.",
+   "Established text: compare/decisions.tsv d034 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
+  ],
+  "decisions": [
+   "d034"
+  ]
+ },
+ {
+  "n": 85,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "अथ मोक्षपदं कथ्यते–यत्र सहजसमाधिक्रमेण मनसा मनः समालोक्यते स एव मोक्षः ।",
+  "scan_page": [
+   64
+  ],
+  "printed_page": "९",
+  "uncertain": [
+   "मोक्षपदं: final letter could be read पद् with a stray dot; anusvara taken"
+  ],
+  "notes": [
+   "Crop: passB/crops/p64_moksapadam.png",
+   "Established text: compare/decisions.tsv d035 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
+  ],
+  "decisions": [
+   "d035"
+  ]
+ },
+ {
+  "n": 86,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "काम-विषहरस्थानं मानसोद्भवः मनोमध्ये कारणं कारणात् उत्पत्तिस्थितिप्रलयाः प्रवर्तन्ते ।",
+  "scan_page": [
+   64
+  ],
+  "printed_page": "९",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphen after काम kept."
+  ]
+ },
+ {
+  "n": 87,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "उक्तं च भगवता महेश्वरेण ।",
+  "scan_page": [
+   64
+  ],
+  "printed_page": "९",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 88,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "‘जीवन्मुक्तिपदे देवि चित्तं बीजनिरञ्जनम् । मृत्युमार्गस्थितो योगी ज्ञात्वा कर्म समभ्यसेत् ॥’",
+  "scan_page": [
+   64
+  ],
+  "printed_page": "९",
+  "uncertain": [],
+  "notes": [
+   "Quoted verse in smaller type with opening and closing single quotation marks as printed."
+  ]
+ },
+ {
+  "n": 89,
+  "printed_number": null,
+  "kind": "other",
+  "deva": "उम्मजन्त मरण हकारण मरणहजं मइ । अथ सुजीवनमरण इसरण गतकन्दुनाविहत इतासु ॥",
+  "scan_page": [
+   64
+  ],
+  "printed_page": "९",
+  "uncertain": [
+   "हकारण: the ह may be a half-form (ह्कारण)",
+   "मह्: final ह may carry a virama or be a plain ह (मह)",
+   "अथ: second letter has a broken loop; alternative अब",
+   "सुजीवन: first letter could be स्तु"
+  ],
+  "notes": [
+   "Vernacular (non-Sanskrit) couplet set between two short horizontal rules, as printed. Crops: passB/crops/p64_vernacular.png, passB/crops/p64_vernacular2.png",
+   "No space printed before final ॥ (normalised).",
+   "Established text: compare/decisions.tsv d036 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
+  ],
+  "decisions": [
+   "d036"
+  ]
+ },
+ {
+  "n": 90,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति जीवन्मुक्तिपदम्, अनेन मार्गेण स्थिरत्वं भवति ।",
+  "scan_page": [
+   64
+  ],
+  "printed_page": "९",
+  "uncertain": [],
+  "notes": [
+   "Follows the second horizontal rule."
+  ]
+ },
+ {
+  "n": 91,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "अथाधारणकर्मोदितशङ्खिनीभेदव्य-वस्थाव्याख्या–गुदमेढ्रान्तरे त्रिकोणत्रिधा-वर्तभगमण्डलमुच्यते, तत्र आधारग्रन्थय एक-द्वित्रयश्च इति, एकद्वित्रयाणां मध्ये ग्रन्थी-नामुपान्तरे चतुष्पत्रं पद्मम् अधोमुखं तिष्ठति, तत्र कर्णिकामध्ये मृणालसूत्रपरिमाणा शङ्खा-वर्ता तत्र प्रवालाङ्कुरसन्निभा द्वित्रिनाडीभूता कुण्डलिनी शक्तिः चैतन्यबीजमुखं गत्वा सुप्ता ।",
+  "scan_page": [
+   64,
+   65
+  ],
+  "printed_page": "९-१०",
+  "uncertain": [
+   "कर्मोदित: repha over मो merges with the o-sign; alternative कमौदित"
+  ],
+  "notes": [
+   "Line-break hyphens after भेदव्य, त्रिधा (end of scan p. 64), एक, ग्रन्थी, शङ्खा kept.",
+   "No punctuation printed after द्वित्रिनाडीभूता at line end. Crops: passB/crops/p64_adharana.png, passB/crops/p65_nadibhuta.png (300-dpi page crops)",
+   "A gathering signature '२' is printed at the foot of scan p. 64 (not transcribed).",
+   "Established text: compare/decisions.tsv d039 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
+  ],
+  "decisions": [
+   "d039"
+  ]
+ },
+ {
+  "n": 92,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "तत्र त्रिपथमध्ये तु सूक्ष्मीभूता व्यवस्थिता । ऊर्णातन्तुनिभाकारा गता सा नाभिमण्डलम् ॥",
+  "scan_page": [
+   65
+  ],
+  "printed_page": "१०",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 93,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "चतुरङ्गुलमानेनाप्यष्टधा कुटिलाकृतिः । स्फुरिता नाभिमध्ये तु शाखाशाखमनेकधा ॥",
+  "scan_page": [
+   65
+  ],
+  "printed_page": "१०",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 94,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "दशनाड्याश्रितं चक्रं नाभिमध्ये प्रकीर्तितम् । इडा च पिङ्गला चैव सुषुम्ना च तृतीयका ॥",
+  "scan_page": [
+   65
+  ],
+  "printed_page": "१०",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 95,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "ऊर्ध्वमार्गस्थिता ह्येता बृहच्छाखावलम्बिताः । जयन्त्यलम्बुसा चैका बृहच्छाखावलम्बिनी ॥",
+  "scan_page": [
+   65
+  ],
+  "printed_page": "१०",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 96,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "प्रणीता सा ह्यनेकैस्तु ब्रह्मावर्तेन संस्थिता ।",
+  "scan_page": [
+   65
+  ],
+  "printed_page": "१०",
+  "uncertain": [],
+  "notes": [
+   "Half-verse ending with a single daṇḍa as printed; no second half follows (prose resumes). Checked on the 300-dpi page image."
+  ]
+ },
+ {
+  "n": 97,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "ब्रह्मदण्डचक्रेणासौ कपालकर्परं यावत्, तस्मिन् कपालकर्परे चन्द्रमण्डलान्तर्गतं कपा-ललिङ्गं लम्पिकास्थानोर्ध्वेऽमृतधारामभिस्र-वति, मस्तकमध्ये गर्भे तिष्ठति तदेवामृतं राजदन्तमये शङ्खिनी ब्रह्मदण्डतले दमयित्वा स्रवति ।",
+  "scan_page": [
+   65,
+   66
+  ],
+  "printed_page": "१०-११",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphens after कपा and अभिस्र kept; स्रवति begins scan p. 66."
+  ]
+ },
+ {
+  "n": 98,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "एकं मुखरन्ध्रं राजदन्तान्तरे, एतदेव शङ्खिनीमुखं ‘दशमद्वारम्’ इत्युच्यते ।",
+  "scan_page": [
+   66
+  ],
+  "printed_page": "११",
+  "uncertain": [],
+  "notes": [
+   "Single quotation marks as printed."
+  ]
+ },
+ {
+  "n": 99,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "यत्र च मूलभगमण्डलान्ते कुण्डलिनी शक्तिर्विनि-र्गता तत्र वामभागोद्भवसोमनाडिका, दक्षि-णभागोद्भवसूर्यनाडिका, चन्द्रो वामाङ्गव्या-पकः, सूर्यो दक्षिणाङ्गव्यापकः, चन्द्रो वामाङ्गे वामनासापुटं, सूर्यो दक्षिणाङ्गे दक्षिणना-सापुटम्–इत्येवं सूर्यचन्द्रौ व्यवस्थितौ ।",
+  "scan_page": [
+   66
+  ],
+  "printed_page": "११",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphens after विनि, दक्षि, व्या, दक्षिणना kept.",
+   "Established text: compare/decisions.tsv d041 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
+  ],
+  "decisions": [
+   "d041"
+  ]
+ },
+ {
+  "n": 100,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "यत्र मूलकन्दे पवनोदयः, मनस उदयः, तपनो-दयः, जीवोदयः, शब्दोदयः, मातृकाक्षरो-दयश्च–इति ।",
+  "scan_page": [
+   66
+  ],
+  "printed_page": "११",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphens after तपनो and मातृकाक्षरो kept.",
+   "Established text: compare/decisions.tsv d042 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
+  ],
+  "decisions": [
+   "d042"
+  ]
+ },
+ {
+  "n": 101,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "मनोमध्ये निद्राविषयम् इच्छा-कार्यो निरञ्जनः परमात्मा ।",
+  "scan_page": [
+   66
+  ],
+  "printed_page": "११",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphen after इच्छा kept."
+  ]
+ },
+ {
+  "n": 102,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "मूलकन्दोद्यतो वायुः सोमसूर्यपथोद्भवः । शक्त्याधारस्थितो याति ब्रह्मदण्डकभेदकः ॥",
+  "scan_page": [
+   66
+  ],
+  "printed_page": "११",
+  "uncertain": [],
+  "notes": [
+   "A stray mark is printed after स्थितो (not transcribed)."
+  ]
+ },
+ {
+  "n": 103,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "मूलकन्दे तु या शक्तिः कुण्डलाकाररूपिणी । उद्गमावर्तवातोऽयं प्राण इत्युच्यते बुधैः ॥",
+  "scan_page": [
+   66
+  ],
+  "printed_page": "११",
+  "uncertain": [
+   "उद्गमावर्त: second conjunct read द्ग; alternative द्भ (उद्भमावर्त)"
+  ],
+  "notes": [
+   "Crop: passB/crops/p66_udgama.png (300-dpi page crop)"
+  ]
+ },
+ {
+  "n": 104,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "कन्ददण्डेन चोद्दण्डैर्भ्रामिता या भुजङ्गिनी । मूर्च्छिता सा शिवं वेत्ति प्राणैरेवं व्यवस्थिता ॥",
+  "scan_page": [
+   66
+  ],
+  "printed_page": "११",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 105,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "जन्मावस्थानादधो लिङ्गः स चाधारकन्दजा-तिमध्यस्थितो गुह्य ऊर्ध्वे भवति, तस्योर्ध्वे लिङ्गस्थानं स्वाधिष्ठानं नाभिमण्डले मणिपूरक-स्योर्ध्वभागेऽनलकः तेनोद्दण्डकाद्यं समाग-च्छति, अधःप्रदेशे मणिपूरकस्य दक्षिणप-श्चिमवर्ति अमेध्यस्थानम्, मध्ये नाभेःकन्दः, तत्र पद्माकृतिः, तत्र शरीरनाडीनामाधारः कथ्यते, हृदये पृथिवीतत्त्वं पीतवर्णं, मध्ये कदम्बगोलकाकृति, तत्र चित्तविश्रान्तिस्थानं तदेव अनलचक्रम्, कण्ठे चोदकप्रवाहपूर्ण-मात्मतत्त्वं तत् विशुद्धिस्थानम्, तालुमध्ये दी-पशिखाकारः सदोद्द्योतः तत्तेजस्तत्त्वम्, कपा-लकन्दराङ्कुरे वायुतत्त्वम्, नासाग्रे आकाश-तत्त्वम्, तस्योर्ध्वे आज्ञास्थानम्, आज्ञास्थाना-न्तरे ग्रन्थिषोडशान्तरे अमृता षोडशी कला, तदन्तरे वालाग्रशतधाश्रया अन्ते तस्योर्ध्वे कलान्ते बिन्दुः, बिन्दुभेदादनन्तरं शृंगाटका-कृतिर्मस्तकस्योद्देशः, तस्मिन् चित्तलयस्थानम्, चित्तस्य शरीरबन्धनाद्द्वयोपेतस्त्रैलोक्यविहारः, तस्याश्रिता ज्ञानशक्तिः, एवं शक्तित्रयालंकृत-श्चिद्दर्पणप्रतिबिम्बः समो विविधभावकलाक-लितः संसारचेष्टावलोकनकुशलः सुप्तावस्थायां रूपी जलचन्द्रवत् दृश्यते यः स परमात्मा सर्वव्यापी महेश्वरः चतुर्दशविधभूतग्रामकर्ता च इति, सोऽयं परमात्मा ॥",
+  "scan_page": [
+   66,
+   67,
+   68
+  ],
+  "printed_page": "११-१३",
+  "uncertain": [
+   "वालाग्र: initial letter read as व; alternative बालाग्र",
+   "कदम्बगोलकाकृति: no visarga seen before the comma; may be lost ink"
+  ],
+  "notes": [
+   "One long prose stretch with commas only, closed by a double daṇḍa on scan p. 68. Line-break hyphens kept, including कन्दजा- (end of scan p. 66 line) and कलाक- (end of scan p. 67).",
+   "हृ, पृ, शृ, दृ printed with the old ṛ ligatures.",
+   "Followed by a short horizontal rule.",
+   "Established text: compare/decisions.tsv d043, d044, d045, d046, d047 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
+  ],
+  "decisions": [
+   "d043",
+   "d044",
+   "d045",
+   "d046",
+   "d047"
+  ]
+ },
+ {
+  "n": 106,
+  "printed_number": null,
+  "kind": "colophon",
+  "deva": "इति श्रीगोरक्षनाथविरचितं परमरहस्योपदेशमहाज्ञान-ममरौघशासनं संपूर्णम् ॥",
+  "scan_page": [
+   68
+  ],
+  "printed_page": "१३",
+  "uncertain": [],
+  "notes": [
+   "Colophon in small type between two horizontal rules; line-break hyphen after महाज्ञान kept. Crop: passB/crops/p68_end_colophon.png (300-dpi strip)",
+   "Below it the editor's three closing verses (numbered १-३, signed '(तिलकम्)') and the line श्रीमदमरेशशिवार्पणं भूयात् । are printed; not transcribed (editorial). Scan p. 69 is blank."
+  ]
+ }
+]
