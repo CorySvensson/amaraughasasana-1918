@@ -1000,5 +1000,72 @@
    "बालाग्र: initial letter faint; alternative वालाग्र"
   ],
   "notes": []
+ },
+ {
+  "n": 75,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "निरञ्जनाश्रिता शक्तिः सूक्ष्मशक्त्या तयाश्रितम् । मनस्याश्रयतामेति ज्ञेयं शक्तित्रयं तु तत् ॥",
+  "scan_page": [
+   63
+  ],
+  "printed_page": "८",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 76,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "शक्तित्रयोद्भवं बीजं बीजात्कामो विषं ततः । कामः सृष्टितया प्रोक्तो विषं मृत्युपदं भवेत् ॥",
+  "scan_page": [
+   63
+  ],
+  "printed_page": "८",
+  "uncertain": [],
+  "notes": [
+   "सृ printed with the old ṛ ligature."
+  ]
+ },
+ {
+  "n": 77,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "किं बहुना, काम-विषहर-निरञ्जनानां ब्रह्म-दण्डमूलाङ्कुरे निवासः एभिर्यदमुखो [एभि-र्यदा मुक्तिः स] मोक्षः भस्मीभूतस्य देहस्य पुनरागमनकार्यं नास्ति ।",
+  "scan_page": [
+   63
+  ],
+  "printed_page": "८",
+  "uncertain": [],
+  "notes": [
+   "Inline bracketed editorial reading printed as [एभि-र्यदा मुक्तिः स]; line-break hyphens after ब्रह्म and एभि kept.",
+   "कार्यं printed with the combined repha-anusvara sign. Crops: passB/crops/p63_ebhiryad.png, passB/crops/p63_karyam.png"
+  ]
+ },
+ {
+  "n": 78,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "अहो मूर्खता लो-कस्य, केचिद्वदन्ति – शुभाशुभकर्मविच्छेदनं मोक्षः ।",
+  "scan_page": [
+   63
+  ],
+  "printed_page": "८",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphen after लो kept."
+  ]
+ },
+ {
+  "n": 79,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "केचिद्वदन्ति – वेदपाठाश्रितो मोक्षः ।",
+  "scan_page": [
+   63
+  ],
+  "printed_page": "८",
+  "uncertain": [],
+  "notes": []
  }
 ]
