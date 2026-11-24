@@ -595,5 +595,136 @@
   "printed_page": "५",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 45,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "नवमे स्फुरते कायो दशमे सामरस्यकम् । पृथ्वीमध्ये भवेत्पृथ्वी चापामापस्तथैव च ॥",
+  "scan_page": [
+   60
+  ],
+  "printed_page": "५",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 46,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "तेजोमध्ये भवेत्तेजो वायुर्वायौ प्रलीयते । आकाशे लीयते सर्वः सतत्त्वः पिण्डसंग्रहः ॥",
+  "scan_page": [
+   60
+  ],
+  "printed_page": "५",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 47,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "अनाहतो दिवारात्रौ ध्वनते तु धनञ्जयः । तत्रारूढो यदा योगी प्राप्नुयात्परमं पदम् ॥",
+  "scan_page": [
+   60
+  ],
+  "printed_page": "५",
+  "uncertain": [],
+  "notes": [
+   "Followed by a short horizontal rule; the prose part (larger type) begins after it."
+  ]
+ },
+ {
+  "n": 48,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "अयं प्रकृतिभेदः, पृथ्वी आपः तेजः वायुः आकाशश्च – इति शरीरे पञ्च गुणाः महाभूतानि भवन्ति, तत्रैव तानि पञ्चविधानि भवन्ति ।",
+  "scan_page": [
+   60,
+   61
+  ],
+  "printed_page": "५-६",
+  "uncertain": [],
+  "notes": [
+   "Prose in larger type, runs over to scan p. 61. Dash printed as a short rule; transcribed –."
+  ]
+ },
+ {
+  "n": 49,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "अस्थि मांसं त्वक् नाडी रोमाणि इति पञ्च-गुणा पृथिवी ।",
+  "scan_page": [
+   61
+  ],
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphen after पञ्च kept. Wide spaces in the justified line normalised."
+  ]
+ },
+ {
+  "n": 50,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "लालामूत्रास्रुनिःस्वेदप्रस्वेदाः – इति पञ्चगुणा आपः ।",
+  "scan_page": [
+   61
+  ],
+  "printed_page": "६",
+  "uncertain": [
+   "स्रु: cluster read as स्+र+उ; alternative स्नु"
+  ],
+  "notes": [
+   "Crop: passB/crops/p61_lalamutra.png"
+  ]
+ },
+ {
+  "n": 51,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "क्षुधा तृष्णा निद्रा आलस्यं कान्तिश्च – इति पञ्चगुणं तेजः ।",
+  "scan_page": [
+   61
+  ],
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 52,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "धावनं वल्गनम् आकुञ्चनं प्रसारणं निरोधश्च – इति पञ्चगुणो वायुः ।",
+  "scan_page": [
+   61
+  ],
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 53,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "रागो द्वेषो लज्जा भयं मोहश्च – इति पञ्चगुण आकाशः – इति पञ्चगुणालङ्कृतानि पञ्चतत्त्वानि ।",
+  "scan_page": [
+   61
+  ],
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 54,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "शब्दः स्पर्शः रसः रूपं गन्धश्च – इति पञ्च भूतगुणाः ।",
+  "scan_page": [
+   61
+  ],
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": []
  }
 ]
