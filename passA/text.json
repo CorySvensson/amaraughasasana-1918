@@ -524,5 +524,67 @@
   "printed_page": "5",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 40,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "प्रथमे जनवात्सल्यं द्वितीये रोगनाशनम् । तृतीयेन कवित्वं च दूराकर्षं चतुर्थके ॥",
+  "scan_page": [
+   60
+  ],
+  "printed_page": "5",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 41,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "पञ्चमे वाचि कामित्वं षष्ठे भूमिं परित्यजेत् । सप्तमे दूरमालोक्य चाष्टमे वज्रवद्भवेत् ॥",
+  "scan_page": [
+   60
+  ],
+  "printed_page": "5",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 42,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "नवमे स्फुरते कायो दशमे सामरस्यकम् । पृथ्वीमध्ये भवेत्पृथ्वी चापामापस्तथैव च ॥",
+  "scan_page": [
+   60
+  ],
+  "printed_page": "5",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 43,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "तेजोमध्ये भवेत्तेजो वायुर्वायौ प्रलीयते । आकाशे लीयते सर्वः सतत्त्वः पिण्डसंग्रहः ॥",
+  "scan_page": [
+   60
+  ],
+  "printed_page": "5",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 44,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "अनाहतो दिवारात्रौ ध्वनते तु धनञ्जयः । तत्रारूढो यदा योगी प्राप्नुयात्परमं पदम् ॥",
+  "scan_page": [
+   60
+  ],
+  "printed_page": "5",
+  "uncertain": [],
+  "notes": [
+   "Followed by a short horizontal rule; the text then changes to large-type prose."
+  ]
  }
 ]
