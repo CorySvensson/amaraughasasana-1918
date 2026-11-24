@@ -987,7 +987,7 @@
   "n": 68,
   "printed_number": null,
   "kind": "prose",
-  "deva": "घ्राणरन्ध्रद्वयं लोचनरन्ध्रद्वयं कर्ण-रन्ध्रद्वयं मुखरन्ध्रद्वयम् उत्सर्गरन्ध्रद्वयम्–इति दश द्वाराणि ।",
+  "deva": "प्राणरन्ध्रद्वयं लोचनरन्ध्रद्वयं कर्ण-रन्ध्रद्वयं मुखरन्ध्रद्वयम् उत्सर्गरन्ध्रद्वयम्–इति दश द्वाराणि ।",
   "scan_page": [
    62
   ],
@@ -995,10 +995,12 @@
   "uncertain": [],
   "notes": [
    "Line-break hyphen after कर्ण kept.",
-   "Established text: compare/decisions.tsv d025 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
+   "Established text: compare/decisions.tsv d025 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs.",
+   "[X] X01: The first akṣara is प्र: the same open प with the diagonal र-stroke as प्राणेन (line 1, same page) and प्राणवातेन (scan p. 57); not घ, whose lower-left bowl is closed (घण्टिकां, scan p. 57). Both passes had read the expected word घ्राण (nostrils); the print has प्राण (sic: expected घ्राण)."
   ],
   "decisions": [
-   "d025"
+   "d025",
+   "X01"
   ]
  },
  {
