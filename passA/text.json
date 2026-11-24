@@ -1000,5 +1000,72 @@
    "sic: printed मूलाङ्कुर (expected मूलाङ्कुरे). Crop: passA/crops/p63_ankure.png",
    "The square-bracketed words [एभिर्यदा मुक्तिः स] are printed in the text (editorial alternative reading); printed spaces inside the brackets normalised; line-end hyphen after एभि kept; line-end hyphen after ब्रह्म kept."
   ]
+ },
+ {
+  "n": 75,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "अहो मूर्खता लो-कस्य, केचिद्वदन्ति–शुभाशुभकर्मविच्छेदनं मोक्षः ।",
+  "scan_page": [
+   63
+  ],
+  "printed_page": "8",
+  "uncertain": [],
+  "notes": [
+   "Line-end hyphen after लो kept."
+  ]
+ },
+ {
+  "n": 76,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "केचिद्वदन्ति–वेदपाठाश्रितो मोक्षः ।",
+  "scan_page": [
+   63
+  ],
+  "printed_page": "8",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 77,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "केचिद्वदन्ति–निरालम्बनलक्षणो मोक्षः ।",
+  "scan_page": [
+   63
+  ],
+  "printed_page": "8",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 78,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "के-चिद्वदन्ति–ध्यानकलाकरणसंबद्धप्रयोगसंभ-वेन रूपबिन्दुनादचैतन्यपिण्डाकाशलक्षणो मोक्षः ।",
+  "scan_page": [
+   63,
+   64
+  ],
+  "printed_page": "8-9",
+  "uncertain": [],
+  "notes": [
+   "Line-end hyphens after के (page break) and संभ kept; a wide printed space after वेन normalised."
+  ]
+ },
+ {
+  "n": 79,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "केचिद्वदन्ति–पूजापूजकमद्यमांसा-दिसुरतप्रसङ्गसानन्दलक्षणो मोक्षः ।",
+  "scan_page": [
+   64
+  ],
+  "printed_page": "9",
+  "uncertain": [],
+  "notes": [
+   "Line-end hyphen after मांसा kept."
+  ]
  }
 ]
