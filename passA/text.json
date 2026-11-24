@@ -1,0 +1,73 @@
+[
+ {
+  "n": 1,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "काश्मीर-संस्कृतग्रन्थावलिः । ग्रन्थाङ्कः २० अमरौघशासनम् । श्रीमन्महामाहेश्वराचार्यवर्य-श्रीसिद्धगोरक्षनाथविरचितम् ।",
+  "scan_page": [
+   50
+  ],
+  "printed_page": null,
+  "uncertain": [],
+  "notes": [
+   "Sanskrit title page. Only the identifying lines (series, volume number, title, attribution) are recorded; the remaining editorial imprint lines on this page (publishing office, editor, press, dates, place) are not transcribed.",
+   "Lines joined with single spaces; ornamental rules omitted."
+  ]
+ },
+ {
+  "n": 2,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "ॐ श्रीमदमृतमूर्तये शंकराय नमः",
+  "scan_page": [
+   56
+  ],
+  "printed_page": "1",
+  "uncertain": [],
+  "notes": [
+   "Invocation line at the head of printed p. 1 (page number not printed on this page). The om sign is a stylised ligature followed by a small raised dot, not transcribed as a separate character. Crop: passA/crops/p56_invocation.png"
+  ]
+ },
+ {
+  "n": 3,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "अथ अमरौघशासनम् ।",
+  "scan_page": [
+   56
+  ],
+  "printed_page": "1",
+  "uncertain": [],
+  "notes": [
+   "Printed on two lines: अथ / अमरौघशासनम् ।"
+  ]
+ },
+ {
+  "n": 4,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "श्रीगोरक्षनाथसिद्धविरचितम् ।",
+  "scan_page": [
+   56
+  ],
+  "printed_page": "1",
+  "uncertain": [],
+  "notes": [
+   "Followed by an ornamental rule."
+  ]
+ },
+ {
+  "n": 5,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "ऊर्ध्वशक्तिनिपाताच्च तथाधःशक्तिकुञ्चनात् । मध्यशक्तिप्रबोधेन जायते परमं सुखम् ॥",
+  "scan_page": [
+   56
+  ],
+  "printed_page": "1",
+  "uncertain": [],
+  "notes": [
+   "No verse numbers are printed anywhere in the text."
+  ]
+ }
+]
