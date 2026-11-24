@@ -399,5 +399,73 @@
   "notes": [
    "Crop: passB/crops/p58_nirdishta.png"
   ]
+ },
+ {
+  "n": 30,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "आकुञ्च्यागजकामरूपमचलं बन्धत्वजातं तनौ नात्यूर्ध्वे चतुरङ्गुलाग्रविदिते स्थाने हृदा प्राणिते । दन्तैर्बन्धुरिते च वातयुगले प्रश्लेषणाश्लेषणात् नाभिग्रन्थिविमोक्षपातसहजे मार्गे मनःसिद्धयः ॥",
+  "scan_page": [
+   59
+  ],
+  "printed_page": "४",
+  "uncertain": [
+   "नात्यूर्ध्वे: a dot after the repha may be an anusvara (नात्यूर्ध्वें)"
+  ],
+  "notes": [
+   "Crop: passB/crops/p59_natyurdhve.png"
+  ]
+ },
+ {
+  "n": 31,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "दूराकारविसर्पिंते च पवने नाभेश्च मार्गस्थिते बन्धेषु त्रिषु सत्सु सोऽपि शिथिले मध्यप्रबोधे सति । क्षिप्रं च ध्रियते द्विपीठमरुतोऽप्यूर्ध्वक्रमाकर्षणे संयुक्तो गतिचित्तशोषणमतः प्राप्येऽनिले तिष्ठति ॥",
+  "scan_page": [
+   59
+  ],
+  "printed_page": "४",
+  "uncertain": [],
+  "notes": [
+   "sic: printed विसर्पिंते (expected विसर्पिते); anusvara printed with the repha. Crop: passB/crops/p59_visarpite.png"
+  ]
+ },
+ {
+  "n": 32,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "मूले मूलोर्ध्वचक्रे वृषणकुलतले वह्निमातङ्गकूले कम्पक्षोभभ्रमाढ्ये ध्वनितपरिचयं घर्मपातोर्ध्वरोम । भूमित्यागं कवित्वं परपुरविशनं वश्यमाकर्षणं च ह्येवं वा चेतनाप्ता प्रभवति निखिला खेचरत्वप्रतिष्ठा ॥",
+  "scan_page": [
+   59
+  ],
+  "printed_page": "४",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 33,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "द्वे ब्रह्मणी वेदितव्ये शब्दब्रह्म परं च तत् । हृदये परमे धाम्नि मध्ये तु रविचन्द्रमाः ॥",
+  "scan_page": [
+   59
+  ],
+  "printed_page": "४",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 34,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "नादं तु तं गृहीत्वा च चैतन्यं तत्र योजयेत् । द्वे ब्रह्मणी वेदितव्ये शब्दब्रह्म परं च तत् ॥",
+  "scan_page": [
+   59
+  ],
+  "printed_page": "४",
+  "uncertain": [],
+  "notes": [
+   "Second line repeats the first line of the previous verse, as printed."
+  ]
  }
 ]
