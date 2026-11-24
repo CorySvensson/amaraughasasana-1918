@@ -69,5 +69,132 @@
   "notes": [
    "No verse numbers are printed anywhere in the text."
   ]
+ },
+ {
+  "n": 6,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "ऊर्ध्वशक्तिनिपातः कन्दचतुष्टयेन ज्ञायते ।",
+  "scan_page": [
+   56
+  ],
+  "printed_page": "1",
+  "uncertain": [],
+  "notes": [
+   "Printed in larger (heading-size) type on its own line, ending in a single daṇḍa."
+  ]
+ },
+ {
+  "n": 7,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "यच्चन्द्रप्रभवं वराम्बरगतं यल्लिङ्गसंज्ञं जलं स प्राणस्तदधः स्थिरं च कमलं धत्ते मुखोर्ध्वं हृदि । वद्ध्वा कुम्भकमात्मगाढरचितं तद्ब्रह्मनाडीगतं ह्यानेतुं वदने षडध्वगकला सैवंविधा सारणा ॥",
+  "scan_page": [
+   56
+  ],
+  "printed_page": "1",
+  "uncertain": [],
+  "notes": [
+   "sic: printed वद्ध्वा (expected बद्ध्वा); the initial letter has no inner stroke of ब. Crop: passA/crops/p56_baddhva.png",
+   "Crop of lines: passA/crops/p56_v2_lines.png"
+  ]
+ },
+ {
+  "n": 8,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "षडध्वगा कथ्यते",
+  "scan_page": [
+   56
+  ],
+  "printed_page": "1",
+  "uncertain": [],
+  "notes": [
+   "Bold section heading, no daṇḍa."
+  ]
+ },
+ {
+  "n": 9,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "घण्टाकोटिकपोलकोटरकुटीजिह्वाग्रमध्याश्रया-च्छङ्खिन्यागतराजदन्तविवरं प्रान्तोर्ध्ववक्रेण यत् । संप्राप्तं हनुरन्ध्रमूलविधिना यच्चन्द्रतोयं मुखे तत्सर्वं रविकालरूपसदने रक्षेत्परा सारणा ॥",
+  "scan_page": [
+   56
+  ],
+  "printed_page": "1",
+  "uncertain": [],
+  "notes": [
+   "Line-end hyphen after मध्याश्रया kept. Crop: passA/crops/p56_hanu_tatsarva.png"
+  ]
+ },
+ {
+  "n": 10,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "कर्मान्तरेण परा सारणा कथ्यते",
+  "scan_page": [
+   57
+  ],
+  "printed_page": "2",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 11,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "नृत्यन्नित्योर्ध्वजिह्वो यदि पिबति पुमान्वक्रधारामृतौघं सुस्वादं शीतलाङ्गं दुरितभयहरं क्षुत्पिपासाविनाशि । पिण्डस्थैर्यं यदस्माद्भवति बत महामृत्युरोगा द्रवन्ते दौर्भाग्यं याति नाशं हरति विषजरां याति काले भ्रमित्वा ॥",
+  "scan_page": [
+   57
+  ],
+  "printed_page": "2",
+  "uncertain": [],
+  "notes": [
+   "Printed with no space before the final double daṇḍa; normalised per convention.",
+   "In this type ब carries an inner diagonal stroke and व does not; पिबति and बत show the stroke, वक्र does not. Crop: passA/crops/p57_v1.png"
+  ]
+ },
+ {
+  "n": 12,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "सारणानन्तरं सारणा कथ्यते",
+  "scan_page": [
+   57
+  ],
+  "printed_page": "2",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 13,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "जिह्वाग्रं त्वथ राजदन्तविवरं नीत्वा ततो घण्टिकां संस्थाप्य प्रतिजिह्वपर्वं शशिनो मार्गे कलां च क्षिपेत् । एवंसारणिके पतन्ति च सुधाधाराः पुनः षण्मुख-गान्धाराप्यथ तत्कलापमथनं नाडीमुखोज्जृम्भणम् ॥",
+  "scan_page": [
+   57
+  ],
+  "printed_page": "2",
+  "uncertain": [
+   "प्रतिजिह्वपर्वं: the sign over व could be an anusvara with reph or an e-mātrā (पर्वे); read as anusvara. Crop: passA/crops/p57_pratijihva.png"
+  ],
+  "notes": [
+   "एवंसारणिके printed without a space.",
+   "Line-end hyphen after षण्मुख kept."
+  ]
+ },
+ {
+  "n": 14,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "सारणानन्तरं प्रतिसारणा कथ्यते",
+  "scan_page": [
+   57
+  ],
+  "printed_page": "2",
+  "uncertain": [],
+  "notes": [
+   "The same section title (प्रतिसारणा) is printed again two headings later after गान्धारानन्तरं; both kept as printed."
+  ]
  }
 ]
