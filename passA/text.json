@@ -715,5 +715,79 @@
   "printed_page": "6",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 55,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "प्राणापान-समानो-दान-व्याना, नाग-कूर्म-कृकर-देवदत्त-धनञ्ज-याश्च–इति दश वाताः ।",
+  "scan_page": [
+   61
+  ],
+  "printed_page": "6",
+  "uncertain": [
+   "कृकर: the first akṣara is a क ligature read as कृ; it could be read कु. Crop: passA/crops/p61_kukara.png"
+  ],
+  "notes": [
+   "sic: printed व्याना, (expected व्यानाः).",
+   "Line-end hyphens after समानो and धनञ्ज kept; spaces printed after some compound hyphens are not kept."
+  ]
+ },
+ {
+  "n": 56,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इडा-पिङ्गला-सुषुम्ना-गान्धारी-हस्तिजिह्वा-यशस्विनी-पूषालम्बुसा-कुहू-शङ्खिनीप्रभृतयः द्वासप्ततिर्नाडीसहस्राणि ।",
+  "scan_page": [
+   61
+  ],
+  "printed_page": "6",
+  "uncertain": [],
+  "notes": [
+   "Spaces printed after some compound hyphens are not kept. Crop: passA/crops/p61_alambusa.png"
+  ]
+ },
+ {
+  "n": 57,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "उत्पत्ति-स्थिति-प्रलयाश्च–इति मार्गत्रयम् ।",
+  "scan_page": [
+   61
+  ],
+  "printed_page": "6",
+  "uncertain": [],
+  "notes": [
+   "Printed with no space before the daṇḍa; normalised."
+  ]
+ },
+ {
+  "n": 58,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "अ-स्थिसंचयं षष्ठ्यधिकं शतत्रयम् अस्त्यस्य प्राणेन संबन्धः ।",
+  "scan_page": [
+   61,
+   62
+  ],
+  "printed_page": "6-7",
+  "uncertain": [],
+  "notes": [
+   "Word divided by a line-end hyphen across the page break (अ- / स्थिसंचयं)."
+  ]
+ },
+ {
+  "n": 59,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "काम-क्रोध-लोभ-मोह-मद-मानाह-ङ्काराश्च–इति सप्त बन्धनानि ।",
+  "scan_page": [
+   62
+  ],
+  "printed_page": "7",
+  "uncertain": [],
+  "notes": [
+   "Line-end hyphen after मानाह kept."
+  ]
  }
 ]
