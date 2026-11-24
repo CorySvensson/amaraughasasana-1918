@@ -1283,5 +1283,74 @@
   "printed_page": "१०",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 95,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "ऊर्ध्वमार्गस्थिता ह्येता बृहच्छाखावलम्बिताः । जयन्त्यलम्बुसा चैका बृहच्छाखावलम्बिनी ॥",
+  "scan_page": [
+   65
+  ],
+  "printed_page": "१०",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 96,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "प्रणीता सा ह्यनेकैस्तु ब्रह्मावर्तेन संस्थिता ।",
+  "scan_page": [
+   65
+  ],
+  "printed_page": "१०",
+  "uncertain": [],
+  "notes": [
+   "Half-verse ending with a single daṇḍa as printed; no second half follows (prose resumes). Checked on the 300-dpi page image."
+  ]
+ },
+ {
+  "n": 97,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "ब्रह्मदण्डचक्रेणासौ कपालकर्परं यावत्, तस्मिन् कपालकर्परे चन्द्रमण्डलान्तर्गतं कपा-ललिङ्गं लम्पिकास्थानोर्ध्वेऽमृतधारामभिस्र-वति, मस्तकमध्ये गर्भे तिष्ठति तदेवामृतं राजदन्तमये शङ्खिनी ब्रह्मदण्डतले दमयित्वा स्रवति ।",
+  "scan_page": [
+   65,
+   66
+  ],
+  "printed_page": "१०-११",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphens after कपा and अभिस्र kept; स्रवति begins scan p. 66."
+  ]
+ },
+ {
+  "n": 98,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "एकं मुखरन्ध्रं राजदन्तान्तरे, एतदेव शङ्खिनीमुखं ‘दशमद्वारम्’ इत्युच्यते ।",
+  "scan_page": [
+   66
+  ],
+  "printed_page": "११",
+  "uncertain": [],
+  "notes": [
+   "Single quotation marks as printed."
+  ]
+ },
+ {
+  "n": 99,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "यत्र च मूलभगमण्डलान्ते कुण्डलिनी शक्तिर्विनि-र्गता तत्र वामभागोद्भवसोमनाडिका, दक्षि-णभागोद्भवसूर्यनाडिका, चन्द्रो वामाङ्गव्या-पकः, सूर्यो दक्षिणाङ्गव्यापकः, चन्द्रो वामाङ्गे वामनासापुटं, सूर्यो दक्षिणाङ्गे दक्षिणना-सापुटम् – इत्येवं सूर्यचन्द्रौ व्यवस्थितौ ।",
+  "scan_page": [
+   66
+  ],
+  "printed_page": "११",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphens after विनि, दक्षि, व्या, दक्षिणना kept."
+  ]
  }
 ]
