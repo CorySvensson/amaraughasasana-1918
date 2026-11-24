@@ -1214,5 +1214,74 @@
    "Vernacular (non-Sanskrit) couplet set between two short horizontal rules, as printed. Crops: passB/crops/p64_vernacular.png, passB/crops/p64_vernacular2.png",
    "No space printed before final ॥ (normalised)."
   ]
+ },
+ {
+  "n": 90,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "इति जीवन्मुक्तिपदम्, अनेन मार्गेण स्थिरत्वं भवति ।",
+  "scan_page": [
+   64
+  ],
+  "printed_page": "९",
+  "uncertain": [],
+  "notes": [
+   "Follows the second horizontal rule."
+  ]
+ },
+ {
+  "n": 91,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "अथाधारणकर्मोदितशङ्खिनीभेदव्य-वस्थाव्याख्या – गुदमेढ्रान्तरे त्रिकोणत्रिधा-वर्तभगमण्डलमुच्यते, तत्र आधारग्रन्थय एक-द्वित्रयश्च इति, एकद्वित्रयाणां मध्ये ग्रन्थी-नामुपान्तरे चतुष्पत्रं पद्मम् अधोमुखं तिष्ठति, तत्र कर्णिकामध्ये मृणालसूत्रपरिमाणा शङ्खा-वर्ता तत्र प्रवालाङ्कुरसन्निभा द्वित्रिनाडीभूता कुण्डलिनी शक्तिः चैतन्यबीजमुखं गत्वा सुप्ता ।",
+  "scan_page": [
+   64,
+   65
+  ],
+  "printed_page": "९-१०",
+  "uncertain": [
+   "कर्मोदित: repha over मो merges with the o-sign; alternative कमौदित"
+  ],
+  "notes": [
+   "Line-break hyphens after भेदव्य, त्रिधा (end of scan p. 64), एक, ग्रन्थी, शङ्खा kept.",
+   "No punctuation printed after द्वित्रिनाडीभूता at line end. Crops: passB/crops/p64_adharana.png, passB/crops/p65_nadibhuta.png (300-dpi page crops)",
+   "A gathering signature '२' is printed at the foot of scan p. 64 (not transcribed)."
+  ]
+ },
+ {
+  "n": 92,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "तत्र त्रिपथमध्ये तु सूक्ष्मीभूता व्यवस्थिता । ऊर्णातन्तुनिभाकारा गता सा नाभिमण्डलम् ॥",
+  "scan_page": [
+   65
+  ],
+  "printed_page": "१०",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 93,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "चतुरङ्गुलमानेनाप्यष्टधा कुटिलाकृतिः । स्फुरिता नाभिमध्ये तु शाखाशाखमनेकधा ॥",
+  "scan_page": [
+   65
+  ],
+  "printed_page": "१०",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 94,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "दशनाड्याश्रितं चक्रं नाभिमध्ये प्रकीर्तितम् । इडा च पिङ्गला चैव सुषुम्ना च तृतीयका ॥",
+  "scan_page": [
+   65
+  ],
+  "printed_page": "१०",
+  "uncertain": [],
+  "notes": []
  }
 ]
