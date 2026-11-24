@@ -1286,5 +1286,75 @@
   "notes": [
    "Line-end hyphens after कपा and अभिस्र kept. Wide printed spaces normalised. Sentence ends on printed p. 11 with स्रवति ।"
   ]
+ },
+ {
+  "n": 95,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "एकं मुखरन्ध्रं राजदन्तान्तरे, एतदेव शङ्खिनीमुखं ‘दशमद्वारम्’ इत्युच्यते ।",
+  "scan_page": [
+   66
+  ],
+  "printed_page": "11",
+  "uncertain": [],
+  "notes": [
+   "Single quotation marks printed, kept."
+  ]
+ },
+ {
+  "n": 96,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "यत्र च मूलभगमण्डलान्ते कुण्डलिनी शक्तिर्विनि-र्गता तत्र वामभागोद्भवसोमनाडिका, दक्षि-णभागोद्भवसूर्यनाडिका, चन्द्रो वामाङ्गव्या-पकः, सूर्यो दक्षिणाङ्गव्यापकः, चन्द्रो वामाङ्गे वामनासापुटं, सूर्यो दक्षिणाङ्गे दक्षिणना-सापुटम्–इत्येवं सूर्यचन्द्रौ व्यवस्थितौ ।",
+  "scan_page": [
+   66
+  ],
+  "printed_page": "11",
+  "uncertain": [],
+  "notes": [
+   "Line-end hyphens after विनि, दक्षि, वामाङ्गव्या and दक्षिणना kept."
+  ]
+ },
+ {
+  "n": 97,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "यत्र मूलकन्दे पवनोदयः, मनस उदयः, तपनो-दयः, जीवोदयः, शब्दोदयः, मातृकाक्षरो-दयश्च–इति ।",
+  "scan_page": [
+   66
+  ],
+  "printed_page": "11",
+  "uncertain": [],
+  "notes": [
+   "Line-end hyphens after तपनो and मातृकाक्षरो kept."
+  ]
+ },
+ {
+  "n": 98,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "मनोमध्ये निद्राविषयम् इच्छा-कार्यो निरञ्जनः परमात्मा ।",
+  "scan_page": [
+   66
+  ],
+  "printed_page": "11",
+  "uncertain": [],
+  "notes": [
+   "Line-end hyphen after इच्छा kept."
+  ]
+ },
+ {
+  "n": 99,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "मूलकन्दोद्यतो वायुः सोमसूर्यपथोद्भवः । शक्त्याधारस्थितो याति ब्रह्मदण्डकभेदकः ॥",
+  "scan_page": [
+   66
+  ],
+  "printed_page": "11",
+  "uncertain": [],
+  "notes": [
+   "Small-type verse. A stray mark under स्थितो is a type blemish."
+  ]
  }
 ]
