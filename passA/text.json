@@ -930,5 +930,75 @@
   "notes": [
    "Verses on this page are set in smaller type, indented, between prose paragraphs."
   ]
+ },
+ {
+  "n": 70,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "चित्ते तृप्ते मनोमुक्तिरूर्ध्वमार्गाश्रितेऽनले । उदानचलितं रेतो मृत्युरेखाविषं विदुः ॥",
+  "scan_page": [
+   63
+  ],
+  "printed_page": "8",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 71,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "चित्तमध्ये भवेद्यस्तु बालाग्रशतधाश्रये । नानाभावविनिर्मुक्तः स च प्रोक्तो निरञ्जनः ॥",
+  "scan_page": [
+   63
+  ],
+  "printed_page": "8",
+  "uncertain": [
+   "बालाग्र: ब/व in small type, read ब."
+  ],
+  "notes": []
+ },
+ {
+  "n": 72,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "निरञ्जनाश्रिता शक्तिः सूक्ष्मशक्त्या तयाश्रितम् । मनस्याश्रयतामेति ज्ञेयं शक्तित्रयं तु तत् ॥",
+  "scan_page": [
+   63
+  ],
+  "printed_page": "8",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 73,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "शक्तित्रयोद्भवं बीजं बीजात्कामो विषं ततः । कामः सृष्टितया प्रोक्तो विषं मृत्युपदं भवेत् ॥",
+  "scan_page": [
+   63
+  ],
+  "printed_page": "8",
+  "uncertain": [
+   "बीजं बीजात्: ब/व in small type, read ब.",
+   "सृष्टितया: सृ printed in the form resembling स्ट (as in असृक्, unit 64)."
+  ],
+  "notes": []
+ },
+ {
+  "n": 74,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "किं बहुना, काम-विषहर-निरञ्जनानां ब्रह्म-दण्डमूलाङ्कुर निवासः एभिर्यदमुखो [एभि-र्यदा मुक्तिः स] मोक्षः भस्मीभूतस्य देहस्य पुनरागमनकार्यं नास्ति ।",
+  "scan_page": [
+   63
+  ],
+  "printed_page": "8",
+  "uncertain": [
+   "पुनरागमनकार्यं: the nasal sign over र्य is shaped like a candrabindu; read as anusvara."
+  ],
+  "notes": [
+   "sic: printed मूलाङ्कुर (expected मूलाङ्कुरे). Crop: passA/crops/p63_ankure.png",
+   "The square-bracketed words [एभिर्यदा मुक्तिः स] are printed in the text (editorial alternative reading); printed spaces inside the brackets normalised; line-end hyphen after एभि kept; line-end hyphen after ब्रह्म kept."
+  ]
  }
 ]
