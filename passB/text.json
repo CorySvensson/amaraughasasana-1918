@@ -1067,5 +1067,76 @@
   "printed_page": "८",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 80,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "केचिद्वदन्ति – निरालम्बनलक्षणो मोक्षः ।",
+  "scan_page": [
+   63
+  ],
+  "printed_page": "८",
+  "uncertain": [],
+  "notes": [
+   "मो of मोक्षः is damaged type (looks like स्लो); read मो. Crop: passB/crops/p63_moksah.png"
+  ]
+ },
+ {
+  "n": 81,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "के-चिद्वदन्ति – ध्यानकलाकरणसंबद्धप्रयोगसंभ-वेन रूपबिन्दुनादचैतन्यपिण्डाकाशलक्षणो मोक्षः ।",
+  "scan_page": [
+   63,
+   64
+  ],
+  "printed_page": "८-९",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphens after के (end of scan p. 63) and संभ kept."
+  ]
+ },
+ {
+  "n": 82,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "केचिद्वदन्ति – पूजापूजकमद्यमांसा-दिसुरतप्रसङ्गसानन्दलक्षणो मोक्षः ।",
+  "scan_page": [
+   64
+  ],
+  "printed_page": "९",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphen after मांसा kept."
+  ]
+ },
+ {
+  "n": 83,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "केचिद्व-दन्ति – मूलकन्दोल्लासितकुण्डलिनीसंचारल-क्षणो मोक्षः ।",
+  "scan_page": [
+   64
+  ],
+  "printed_page": "९",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphens after केचिद्व and संचारल kept."
+  ]
+ },
+ {
+  "n": 84,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "केचिद्वदन्ति – सुसमदृष्टिनिपा-तलक्षणो मोक्षः, इत्येवंविधभावनाश्रितल-क्षणो मोक्षो न भवति ।",
+  "scan_page": [
+   64
+  ],
+  "printed_page": "९",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphens after निपा and श्रितल kept. दृ printed with the old ṛ ligature."
+  ]
  }
 ]
