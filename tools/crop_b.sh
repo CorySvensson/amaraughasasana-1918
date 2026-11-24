@@ -7,6 +7,6 @@ set -e
 P=$1; SH=$2; K=$3; X=$4; Y=$5; W=$6; H=$7; N=$8
 OFF=$(convert passB/pages/h-$P.png -fuzz 30% -format %@ info:)
 TX=$(echo $OFF | sed 's/.*+\([0-9]*\)+\([0-9]*\)$/\1/'); TY=$(echo $OFF | sed 's/.*+\([0-9]*\)+\([0-9]*\)$/\2/')
-X4=$(( (TX+X)*4/3 )); Y4=$(( (TY+K*SH+Y)*4/3 )); W4=$((W*4/3)); H4=$((H*4/3))
+X4=$(( (TX+X)*4/3 )); Y4=$(( (TY+K*SH+Y+70)*4/3 )); W4=$((W*4/3)); H4=$((H*4/3))
 pdftoppm -f $P -l $P -r 400 -gray -png -x $X4 -y $Y4 -W $W4 -H $H4 -singlefile source/scan.pdf passB/crops/$N
 echo passB/crops/$N.png

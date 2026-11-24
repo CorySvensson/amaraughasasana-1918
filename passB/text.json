@@ -149,5 +149,255 @@
   "notes": [
    "Unnumbered verse; line-break hyphen after -मध्याश्रया kept."
   ]
+ },
+ {
+  "n": 12,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "कर्मान्तरेण परा सारणा कथ्यते",
+  "scan_page": [
+   57
+  ],
+  "printed_page": "२",
+  "uncertain": [],
+  "notes": [
+   "Bold heading, no daṇḍa."
+  ]
+ },
+ {
+  "n": 13,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "नृत्यन्नित्योर्ध्वजिह्वो यदि पिबति पुमान्वक्रधारामृतौघं सुस्वादं शीतलाङ्गं दुरितभयहरं क्षुत्पिपासाविनाशि । पिण्डस्थैर्यं यदस्माद्भवति वत महामृत्युरोगा द्रवन्ते दौर्भाग्यं याति नाशं हरति विषजरां याति काले भ्रमित्वा ॥",
+  "scan_page": [
+   57
+  ],
+  "printed_page": "२",
+  "uncertain": [
+   "वत: initial letter read as व (no ba-stroke seen); alternative बत"
+  ],
+  "notes": [
+   "sic: printed वत (expected बत).",
+   "No space printed before final ॥ (normalised per convention). Crops: passB/crops/p57_pibati.png, passB/crops/p57_yadasmad_zoom.png"
+  ]
+ },
+ {
+  "n": 14,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "सारणानन्तरं सारणा कथ्यते",
+  "scan_page": [
+   57
+  ],
+  "printed_page": "२",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 15,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "जिह्वाग्रं त्वथ राजदन्तविवरं नीत्वा ततो घण्टिकां संस्थाप्य प्रतिजिह्वपर्व शशिनो मार्गे कलां च क्षिपेत् । एवंसारणिके पतन्ति च सुधाधाराः पुनः षण्मुख-गान्धाराप्यथ तत्कलापमथनं नाडीमुखोज्जृम्भणम् ॥",
+  "scan_page": [
+   57
+  ],
+  "printed_page": "२",
+  "uncertain": [],
+  "notes": [
+   "Line-break hyphen after षण्मुख kept."
+  ]
+ },
+ {
+  "n": 16,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "सारणानन्तरं प्रतिसारणा कथ्यते",
+  "scan_page": [
+   57
+  ],
+  "printed_page": "२",
+  "uncertain": [],
+  "notes": [
+   "Crop: passB/crops/p57_heading_pratisarana.png"
+  ]
+ },
+ {
+  "n": 17,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "प्राणवातेन नीत्वोर्ध्वं कोटरे चन्द्रजां कलाम् । मन्थितां दिव्यजातां च तेन गान्धारकर्मणा ॥",
+  "scan_page": [
+   57
+  ],
+  "printed_page": "२",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 18,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "गान्धारानन्तरं प्रतिसारणा कथ्यते",
+  "scan_page": [
+   57
+  ],
+  "printed_page": "२",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 19,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "नासापश्चिममार्गवाह्पवनात्प्राणेऽतिदीर्घीकृते चन्द्राम्बु प्रतिसारणां सुकृतिनः प्राग्घण्टिकायाः पथः । सिञ्चन्कालविशालवह्निवशगं भूत्वा स नाडीशतं तत्कार्यं कुरुते पुनर्नवतनुं जीर्णद्रुमस्कन्धवत् ॥",
+  "scan_page": [
+   57
+  ],
+  "printed_page": "२",
+  "uncertain": [],
+  "notes": [
+   "वाह् printed with virama under ह. Crops: passB/crops/p57_nasapascima.png, passB/crops/p57_sincan.png"
+  ]
+ },
+ {
+  "n": 20,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "प्रतिसारणानन्तरं शङ्खसारणा कथ्यते",
+  "scan_page": [
+   57
+  ],
+  "printed_page": "२",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 21,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "प्रोत्क्षिप्तं वृषणस्य गोलकयुगं मध्ये ध्वजं प्रोद्धुजं नित्योर्ध्वं वत शङ्खसारणविधौ वक्रं विधेयं निजम् । सर्वस्थानशरीरबन्धनवशात्स्कन्धोद्धृतानां यथा नाडीनां मुखतः सुधानिधिजलं सिञ्चन्नधो गच्छति ॥",
+  "scan_page": [
+   57,
+   58
+  ],
+  "printed_page": "२-३",
+  "uncertain": [
+   "प्रोद्धुजं: conjunct unclear at line end; alternative प्रोद्ध्वजं",
+   "नित्योर्ध्वं: vowel sign above ध्व may be े; alternative नित्योर्ध्वे"
+  ],
+  "notes": [
+   "Verse runs over from scan p. 57 to p. 58.",
+   "sic: printed वत (expected बत); no ba-stroke seen. Crop: passB/crops/p57_protksipta.png"
+  ]
+ },
+ {
+  "n": 22,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "कर्मान्तरेण शङ्खसारणा कथ्यते",
+  "scan_page": [
+   58
+  ],
+  "printed_page": "३",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 23,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "वृषणाकर्षणं कार्यमथवा शङ्खसारणा । बोधनं चैव कुण्डल्यास्तिष्ठेच्चैवोत्कटासनम् ॥",
+  "scan_page": [
+   58
+  ],
+  "printed_page": "३",
+  "uncertain": [],
+  "notes": [
+   "Crop: passB/crops/p58_vodhanam.png (ba-stroke visible)"
+  ]
+ },
+ {
+  "n": 24,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "शङ्खसारणानन्तरं महासारणा कथ्यते",
+  "scan_page": [
+   58
+  ],
+  "printed_page": "३",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 25,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "पश्चादासनशुद्धवातनिकरानादाय कण्ठत्रणात् संस्थाप्या रविमण्डले तु भुजगी संभूतनाडीत्रयात् । देवी मध्यपथोदिता प्रकुरुते कम्पं ततो मूर्च्छनां दूराकर्षणदर्शनं श्रुतिगणांश्चान्या महासारणा ॥",
+  "scan_page": [
+   58
+  ],
+  "printed_page": "३",
+  "uncertain": [
+   "कण्ठत्रणात्: cluster looks like त्र; alternative व्र (कण्ठव्रणात्)"
+  ],
+  "notes": [
+   "Two spaces printed before कण्ठ… (normalised). Crop: passB/crops/p58_kanthavranat.png"
+  ]
+ },
+ {
+  "n": 26,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "कर्मान्तरेण महासारणा कथ्यते",
+  "scan_page": [
+   58
+  ],
+  "printed_page": "३",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 27,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "आधाराम्बुजकोशकन्दभुजगी संभूय नाडीत्रयात् चन्द्रार्कोद्भवनाडिकोर्ध्वयुगलं चाद्वैतपथ्यागतम् । तत्रैवाङ्गुलिभिर्निपीड्य क्रमशः शान्ति मनो मारुतं चन्द्रो याति रविं ततश्च भुवने तुल्या महासारणा ॥",
+  "scan_page": [
+   58
+  ],
+  "printed_page": "३",
+  "uncertain": [],
+  "notes": [
+   "शान्ति printed without anusvara. Crop: passB/crops/p58_shanti.png"
+  ]
+ },
+ {
+  "n": 28,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "सूर्यान्तः शशिवीचिदन्तवदन[ने]प्रान्तप्लवौघोरगी संप्राप्ते पवनातिसङ्गहरणे क्षिप्रं ततो धाविता । श्रीमन्मध्यपथान्ततो विदधती कम्पादि कोपान्विता तस्यैवाश्रययायिनोऽपि शशिनो दत्ता सुधा संमता ॥",
+  "scan_page": [
+   58
+  ],
+  "printed_page": "३",
+  "uncertain": [
+   "सङ्गहरणे: cluster read as ङ्ग; could be ङ्ग्र"
+  ],
+  "notes": [
+   "Inline bracketed editorial reading [ने] printed. Crop: passB/crops/p58_suryanta.png"
+  ]
+ },
+ {
+  "n": 29,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "आदौ शोषणिकोऽत्र सारणमतः कार्यं महासारणं कर्तव्यं प्रतिसारणं च गुरुणा निर्दिष्टमार्गं क्रमात् । पश्चादेव च शङ्खसारणविधौ कार्यं महासारणं संमूर्च्छा वितताकृतिः प्रतिदिनं वेलात्रयं दीयताम् ॥",
+  "scan_page": [
+   58
+  ],
+  "printed_page": "३",
+  "uncertain": [],
+  "notes": [
+   "Crop: passB/crops/p58_nirdishta.png"
+  ]
  }
 ]
