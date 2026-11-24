@@ -1422,5 +1422,41 @@
   "printed_page": "११",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 105,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "जन्मावस्थानादधो लिङ्गः स चाधारकन्दजा-तिमध्यस्थितो गुह्य ऊर्ध्वं भवति, तस्योर्ध्वं लिङ्गस्थानं स्वाधिष्ठानं नाभिमण्डले मणिपूरक-स्योर्ध्वभागेऽनलकः तेनोद्दण्डकार्यं समाग-च्छति, अधःप्रदेशे मणिपूरकस्य दक्षिणप-श्चिमवर्ति अमेध्यस्थानम्, मध्ये नाभेःकन्दः, तत्र पद्माकृतिः, तत्र शरीरनाडीनामाधारः कथ्यते, हृदये पृथिवीतत्त्वं पीतवर्णं, मध्ये कदम्बगोलकाकृति, तत्र चित्तविश्रान्तिस्थानं तदेव अनलचक्रम्, कण्ठे चोदकप्रवाहपूर्ण-मात्मतत्त्वं तत् विशुद्धिस्थानम्, तालुमध्ये दी-पशिखाकारः सदोद्द्योतः तत्तेजस्तत्त्वम्, कपा-लकन्दराङ्कुरे वायुतत्त्वम्, नासाग्रे आकाश-तत्त्वम्, तस्योर्ध्वं आज्ञास्थानम्, आज्ञास्थाना-न्तरे ग्रन्थिषोडशान्तरे अमृता षोडशी कला, तदन्तरे वालाग्रशतधाश्रया अन्ते तस्योर्ध्वं कलान्ते बिन्दुः, बिन्दुभेदादनन्तरं शृंगाटका-कृतिर्मस्तकस्योद्देशः, तस्मिन् चित्तलयस्थानम्, चित्तस्य शरीरबन्धनाद्द्वयोपेतस्त्रैलोक्यविहारः, तस्याश्रिता ज्ञानशक्तिः, एवं शक्तित्रयालंकृत-श्चिद्दर्पणप्रतिबिम्बः समो विविधभावकलाक-लितः संसारचेष्टावलोकनकुशलः सुप्तावस्थायां रूपी जलचन्द्रवत् दृश्यते यः स परमात्मा सर्वव्यापी महेश्वरः चतुर्दशविधभूतग्रामकर्ता च इति, सोऽयं परमात्मा ॥",
+  "scan_page": [
+   66,
+   67,
+   68
+  ],
+  "printed_page": "११-१३",
+  "uncertain": [
+   "वालाग्र: initial letter read as व; alternative बालाग्र",
+   "कदम्बगोलकाकृति: no visarga seen before the comma; may be lost ink"
+  ],
+  "notes": [
+   "One long prose stretch with commas only, closed by a double daṇḍa on scan p. 68. Line-break hyphens kept, including कन्दजा- (end of scan p. 66 line) and कलाक- (end of scan p. 67).",
+   "हृ, पृ, शृ, दृ printed with the old ṛ ligatures.",
+   "Followed by a short horizontal rule."
+  ]
+ },
+ {
+  "n": 106,
+  "printed_number": null,
+  "kind": "colophon",
+  "deva": "इति श्रीगोरक्षनाथविरचितं परमरहस्योपदेशमहाज्ञान-ममरौघशासनं संपूर्णम् ॥",
+  "scan_page": [
+   68
+  ],
+  "printed_page": "१३",
+  "uncertain": [],
+  "notes": [
+   "Colophon in small type between two horizontal rules; line-break hyphen after महाज्ञान kept. Crop: passB/crops/p68_end_colophon.png (300-dpi strip)",
+   "Below it the editor's three closing verses (numbered १-३, signed '(तिलकम्)') and the line श्रीमदमरेशशिवार्पणं भूयात् । are printed; not transcribed (editorial). Scan p. 69 is blank."
+  ]
  }
 ]
