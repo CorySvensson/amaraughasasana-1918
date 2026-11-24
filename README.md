@@ -1,0 +1,35 @@
+# Amaraughaśāsana of Gorakṣanātha: the 1918 Kashmir Series print, transcribed clean-room, with every step open to checking
+
+**Version 0.9: public review draft.** Corrections are welcome (see "Report a correction" below). Version 1.0 follows an independent human proofreading.
+
+**By:** Cory Svensson, computer engineer and independent researcher. Contact: C.J.Svensson@proton.me.
+
+## What this is
+A letter-by-letter transcription of the Amaraughaśāsana attributed to Gorakṣanātha, as printed in Kashmir Series of Texts and Studies XX (Bombay 1918), edited by Mukund Rām Shāstrī (died 1921). The print is in the public domain.
+
+It records what is PRINTED: misprints are kept and marked *sic* in the notes with the expected form; the editor's two inline bracketed readings and a vernacular couplet are kept as printed. It is not a translation and not a critical edition.
+
+The git history of this repository is part of the evidence: every transcription step was committed as it was made (rules in `PROTOCOL.md`, fixed before the first transcription commit).
+
+## Files
+- `release/`: the established text in Devanagari and IAST (plain text, one unit per line).
+- `established/text.json`: every unit with its scan page, printed page, notes, *sic* flags and the decisions that settled it.
+- `passA/`, `passB/`: the two independent transcriptions, each with its method and the page crops it used.
+- `compare/`: the machine comparison of the two passes (`differences.tsv`, `boundaries.tsv`), every difference settled from the page image (`decisions.tsv`, crops in `compare/crops/`), the conventions (`CONVENTIONS.md`), a cross-check that used an outside e-text only to point at places worth re-reading (`CROSSCHECK.md`, `crosscheck_decisions.tsv`), and the scripts (`compare/tools/`).
+- `source/SHA256.txt`: the fingerprint of the scan used (Internet Archive scan SP_4070, binding KSTS XIX, XX and XXIV). The scan itself is not stored here.
+
+## How to check any unit yourself
+1. Download the scan from the Internet Archive and compare its SHA-256 with `source/SHA256.txt`.
+2. Look up the unit in `established/text.json`; open the scan page given in `scan_page` and read it against our text.
+3. To rebuild from the two passes, run from the repository root, in order: `python3 compare/diff_passes.py`, `python3 compare/tools/establish.py`, `python3 compare/tools/apply_crosscheck.py`, `python3 compare/tools/export_text.py`.
+
+## Limits, stated plainly
+- Both passes were made by the same AI system (Claude, an Anthropic model), run as two separate sessions without access to each other's output, under the author's direction. Independence is procedural: an outside human proofreader is the condition for version 1.0.
+- The cross-check found two places where both passes had written the expected word instead of the printed one (`compare/CROSSCHECK.md`). They are fixed, with crops. The vernacular couplet (scan p. 64) is in small type: read it first.
+- Third-party e-text readings are not reproduced; only our own decisions are recorded.
+
+## Report a correction
+Give the unit number and scan page, and what the page shows. Every accepted correction is listed in `CHANGELOG.md` with its evidence.
+
+## Licence and citation
+Transcription, notes and audit files: Creative Commons Attribution 4.0 International (CC BY 4.0), see `LICENSE`. The 1918 print itself is public domain. How to cite: `CITATION.cff`.
