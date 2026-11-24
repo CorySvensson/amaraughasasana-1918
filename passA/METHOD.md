@@ -20,3 +20,5 @@
 
 ## Decision log
 - p. 56: the invocation line opens with a stylised om sign followed by a raised dot; recorded as ॐ plus space (the dot treated as a separator mark, noted).
+- p. 60 onward: after a rule the text switches to large-type prose with single daṇḍas and dash-separated lists. Prose units are cut at each single daṇḍa (one sentence or list-group per record), as already done for the single-daṇḍa line at unit 6; a printed comma inside a sentence does not cut. Dashes are transcribed as an en-dash-like '–' only where printed; spacing around the dash follows the print (usually none before 'इति').
+- In this type ब has an inner diagonal stroke and व none; each ब/व was decided on that basis.

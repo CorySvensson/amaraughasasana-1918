@@ -586,5 +586,72 @@
   "notes": [
    "Followed by a short horizontal rule; the text then changes to large-type prose."
   ]
+ },
+ {
+  "n": 45,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "अयं प्रकृतिभेदः, पृथ्वी आपः तेजः वायुः आकाशश्च–इति शरीरे पञ्च गुणाः महाभूतानि भवन्ति, तत्रैव तानि पञ्चविधानि भवन्ति ।",
+  "scan_page": [
+   60,
+   61
+  ],
+  "printed_page": "5-6",
+  "uncertain": [],
+  "notes": [
+   "Large-type prose begins after a rule on printed p. 5; the sentence runs onto p. 6. Printed dashes before इति are transcribed '–' with no spaces."
+  ]
+ },
+ {
+  "n": 46,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "अस्थि मांसं त्वक् नाडी रोमाणि इति पञ्च-गुणा पृथिवी ।",
+  "scan_page": [
+   61
+  ],
+  "printed_page": "6",
+  "uncertain": [],
+  "notes": [
+   "Line-end hyphen after पञ्च kept."
+  ]
+ },
+ {
+  "n": 47,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "लालामूत्राम्बुनिःस्वेदप्रस्वेदाः–इति पञ्चगुणा आपः ।",
+  "scan_page": [
+   61
+  ],
+  "printed_page": "6",
+  "uncertain": [],
+  "notes": [
+   "Crop: passA/crops/p61_mutrambu.png"
+  ]
+ },
+ {
+  "n": 48,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "क्षुधा तृष्णा निद्रा आलस्यं कान्तिश्च–इति पञ्चगुणं तेजः ।",
+  "scan_page": [
+   61
+  ],
+  "printed_page": "6",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 49,
+  "printed_number": null,
+  "kind": "prose",
+  "deva": "धावनं वल्गनम् आकुञ्चनं प्रसारणं निरोधश्च–इति पञ्चगुणो वायुः ।",
+  "scan_page": [
+   61
+  ],
+  "printed_page": "6",
+  "uncertain": [],
+  "notes": []
  }
 ]
