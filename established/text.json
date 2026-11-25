@@ -111,7 +111,7 @@
   "n": 9,
   "printed_number": null,
   "kind": "verse",
-  "deva": "यच्चन्द्रप्रभवं वराम्बरगतं यल्लिङ्गसंज्ञं जलं स प्राणस्तदधः स्थिरं च कमलं धत्ते मुखोर्ध्वं हृदि । वद्ध्वा कुम्भकमात्मगाढरचितं तद्ब्रह्मनाडीगतं ह्यानेतुं वदने षडध्वगकला सैवंविधा सारणा ॥",
+  "deva": "यच्चन्द्रप्रभवं वराम्बरगतं यल्लिङ्गसंज्ञं जलं स प्राणस्तदधः स्थिरं च कमलं धत्ते मुखोर्ध्वं हृदि । वद्ध्वा कुम्भकमात्मगाढरचितं तद्ब्रह्मनाडीगतं ह्यानेतुं वदने पडध्वगकला सैवंविधा सारणा ॥",
   "scan_page": [
    56
   ],
@@ -119,7 +119,8 @@
   "uncertain": [],
   "notes": [
    "Unnumbered verse.",
-   "sic: printed वद्ध्वा (expected बद्ध्वा); the initial letter has no ba-stroke. Crop: passB/crops/p56_vaddhva.png"
+   "sic: printed वद्ध्वा (expected बद्ध्वा); the initial letter has no ba-stroke. Crop: passB/crops/p56_vaddhva.png",
+   "sic: printed पडध्वगकला (expected षडध्वगकला); the first letter is an open प with no ṣa diagonal, unlike the heading षडध्वगा on the same page. Cross-check X03 (third OCR reading as pointer). Crops: compare/crops/x09_padadhva-56.png, compare/crops/x09_sadadhva_heading_ref-56.png"
   ]
  },
  {
