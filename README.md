@@ -4,7 +4,7 @@
 
 **Series:** one of the Akṣara Editions, Sanskrit texts transcribed letter by letter from public-domain prints: https://github.com/CorySvensson/sanskrit-akshara-editions
 
-**By:** Cory Svensson, computer engineer and independent researcher. Contact: C.J.Svensson@proton.me.
+**By:** Cory Svensson, computer engineer and independent researcher. Contact: C.J.Svensson@proton.me. ORCID: https://orcid.org/0009-0007-1628-6065.
 
 ## What this is
 A letter-by-letter transcription of the Amaraughaśāsana attributed to Gorakṣanātha, as printed in Kashmir Series of Texts and Studies XX (Bombay 1918), edited by Mukund Rām Shāstrī (died 1921). The print is in the public domain.
