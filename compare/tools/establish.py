@@ -47,6 +47,9 @@ out = []
 for n, r in units.items():
     r = dict(r)
     if n in settled: r['settled'] = settled[n]          # every decision taken on this unit, including those where pass B stood
+    if n in settled and r.get('uncertain'):           # an uncertainty about a word that a decision has settled is no longer open
+        done = {decs[i]['passB'].strip() for i in settled[n]}
+        r['uncertain'] = [u for u in r['uncertain'] if u.split(':')[0].strip() not in done]
     if n in applied:
         r['deva'] = ' '.join(words[n])
         r['decisions'] = applied[n]

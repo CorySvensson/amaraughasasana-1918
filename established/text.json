@@ -127,6 +127,9 @@
   ],
   "decisions": [
    "X03"
+  ],
+  "settled": [
+   "X03"
   ]
  },
  {
@@ -180,9 +183,7 @@
    57
   ],
   "printed_page": "२",
-  "uncertain": [
-   "वत: initial letter read as व (no ba-stroke seen); alternative बत"
-  ],
+  "uncertain": [],
   "notes": [
    "sic: printed वत (expected बत).",
    "No space printed before final ॥ (normalised per convention). Crops: passB/crops/p57_pibati.png, passB/crops/p57_yadasmad_zoom.png"
@@ -1073,7 +1074,8 @@
    "[X] X01: The first akṣara is प्र: the same open प with the diagonal र-stroke as प्राणेन (line 1, same page) and प्राणवातेन (scan p. 57); not घ, whose lower-left bowl is closed (घण्टिकां, scan p. 57). Both passes had read the expected word घ्राण (nostrils); the print has प्राण, probably for घ्राण (prāṇarandhra, \"breath-opening\", is not impossible for the nostrils)."
   ],
   "settled": [
-   "d025"
+   "d025",
+   "X01"
   ],
   "decisions": [
    "d025",
@@ -1435,8 +1437,6 @@
   "printed_page": "९",
   "uncertain": [
    "हकारण: the ह may be a half-form (ह्कारण)",
-   "मह्: final ह may carry a virama or be a plain ह (मह)",
-   "अथ: second letter has a broken loop; alternative अब",
    "सुजीवन: first letter could be स्तु"
   ],
   "notes": [
@@ -1705,14 +1705,15 @@
    "हृ, पृ, शृ, दृ printed with the old ṛ ligatures.",
    "Followed by a short horizontal rule.",
    "Established text: compare/decisions.tsv d043, d044, d045, d046, d047 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs.",
-   "[X] X02: The conjunct after ना is a single stacked द्व (one द with व beneath, the width of one akṣara), not द्द्व. Both passes had written the grammatically expected ablative -ād + dvaya; the print writes -ādvaya: द्व for द्द्व, an ordinary optional spelling (Pāṇini 8.4.65), not a misprint."
+   "[X] X02: The conjunct after ना is a single stacked द्व (one द with व beneath, the width of one akṣara), not द्द्व. Both passes had written the grammatically expected ablative -ād + dvaya; the print writes -ādvaya: द्व for द्द्व, an ordinary simplified spelling, common in prints and manuscripts, not a misprint."
   ],
   "settled": [
    "d043",
    "d044",
    "d045",
    "d046",
-   "d047"
+   "d047",
+   "X02"
   ],
   "decisions": [
    "d043",
