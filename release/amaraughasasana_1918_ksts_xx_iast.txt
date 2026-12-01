@@ -1,5 +1,5 @@
 Amaraughaśāsana of Gorakṣanātha, as printed in Kashmir Series of Texts and Studies XX (Bombay 1918), ed. Mukunda Rāma Śāstrī.
-Clean-room transcription, version 0.9 (public review draft). Misprints kept as printed; see established/text.json for sic notes.
+Letter-by-letter transcription from the page images, version 0.9 (public review draft). Misprints kept as printed; see established/text.json for sic notes.
 
 amaraughaśāsanam |
 śrīmanmahāmāheśvarācāryavarya-śrīsiddhagorakṣanāthaviracitam |
