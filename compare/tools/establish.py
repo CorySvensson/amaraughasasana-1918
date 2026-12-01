@@ -41,9 +41,12 @@ for d in sorted(diffs, key=lambda d: d['id']):
     W[pos:pos + len(old)] = rep; cursor[n] = pos + len(rep)
     applied.setdefault(n, []).append(d['id'])
 
+settled = {}
+for d in sorted(diffs, key=lambda d: d['id']): settled.setdefault(int(d['unitB']), []).append(d['id'])
 out = []
 for n, r in units.items():
     r = dict(r)
+    if n in settled: r['settled'] = settled[n]          # every decision taken on this unit, including those where pass B stood
     if n in applied:
         r['deva'] = ' '.join(words[n])
         r['decisions'] = applied[n]

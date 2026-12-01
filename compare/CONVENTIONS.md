@@ -1,7 +1,7 @@
 # Comparison conventions (settled from the page images)
 
 ## C1. The dash (–) before इति and after वदन्ति etc.
-27 differences (d009, d011-d018, d020, d023-d026, d028-d034, d039, d041, d042, and the dash part of d010 and d035) differ only in whether the dash has a space on each side.
+26 differences (24 rows that differ only in the dash: d009, d011-d018, d020, d023-d026, d028-d034, d039, d041, d042; and the dash part of d010 and d035) differ only in whether the dash has a space on each side.
 
 What the print does: the compositor sets the rule closed up to the words on both sides, e.g. p62 l.3 `ङ्काराश्च–इति` (the rule touches both words; crop `compare/crops/conv_dash_p62_tight.png`) and p61 `मोहश्च–इति`, `आकाशः–इति` (gaps of a hair space only, far narrower than the word spaces in the same line; `compare/crops/d013_dash.png`). Where a wider gap appears (p62 `श्लेष्माण – इति`, `compare/crops/conv_dash_p62_wide.png`) it is justification spacing of that line, the same stretching that widens word spaces elsewhere in justified prose.
 

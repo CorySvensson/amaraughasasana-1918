@@ -7,9 +7,9 @@
 **By:** Cory Svensson, computer engineer and independent researcher. Contact: C.J.Svensson@proton.me. ORCID: https://orcid.org/0009-0007-1628-6065.
 
 ## What this is
-A letter-by-letter transcription of the Amaraughaśāsana attributed to Gorakṣanātha, as printed in Kashmir Series of Texts and Studies XX (Srinagar, printed at Bombay, 1918), edited by Mukund Rām Shāstrī (died 1921). The print is in the public domain.
+A letter-by-letter transcription of the Amaraughaśāsana attributed to Gorakṣanātha, as printed in Kashmir Series of Texts and Studies XX (Srinagar, printed at Bombay, 1918), edited by Mukunda Rāma Śāstrī (1860-1921, per the Deutsche Nationalbibliothek authority record GND 1130592227; the title page spells the name Mukund Rām Shāstrī). The print is in the public domain.
 
-It records what is printed: misprints are kept and marked *sic* in the notes with the expected form; the editor's two inline bracketed readings and a vernacular couplet are kept as printed. It is not a translation and not a critical edition.
+It records what is printed: misprints are kept and marked *sic* in the notes with the expected form; the editor's two readings printed in square brackets in the 1918 text (units 28 and 77) and a vernacular couplet (unit 89, apparently early Hindi or Apabhraṃśa) are kept as printed. It is not a translation and not a critical edition.
 
 The git history of this repository is part of the evidence: every transcription step was committed as it was made (rules in `PROTOCOL.md`, fixed before the first transcription commit).
 
@@ -27,7 +27,8 @@ The git history of this repository is part of the evidence: every transcription 
 
 ## Limits
 - Both passes were made by the same AI system (Claude, an Anthropic model), run as two separate sessions without access to each other's output, under the author's direction. Independence is procedural: an outside human proofreader is the condition for version 1.0.
-- The cross-check found two places where both passes had written the expected word instead of the printed one (`compare/CROSSCHECK.md`). They are fixed, with crops. The vernacular couplet (scan p. 64) is in small type: read it first.
+- The cross-checks found three places where both passes had written the expected word instead of the printed one (X01-X03, `compare/CROSSCHECK.md` and `CHANGELOG.md`). They are fixed, with crops.
+- The vernacular couplet (unit 89, scan p. 64) is in small type, and its sense cannot be used to check the letters: in हकारण, मरणहजं, मइ and इसरण the letters read as ह and इ look alike at this resolution. Proofreader first.
 - Third-party e-text readings are not reproduced; only our own decisions are recorded.
 
 ## Report a correction

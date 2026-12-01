@@ -11,6 +11,9 @@
   "uncertain": [],
   "notes": [
    "Sanskrit title page, main title in large type. Above it on the same page: series line and volume number (not transcribed)."
+  ],
+  "settled": [
+   "d001"
   ]
  },
  {
@@ -120,7 +123,10 @@
   "notes": [
    "Unnumbered verse.",
    "sic: printed वद्ध्वा (expected बद्ध्वा); the initial letter has no ba-stroke. Crop: passB/crops/p56_vaddhva.png",
-   "sic: printed पडध्वगकला (expected षडध्वगकला); the first letter is an open प with no ṣa diagonal, unlike the heading षडध्वगा on the same page. Cross-check X03 (third OCR reading as pointer). Crops: compare/crops/x09_padadhva-56.png, compare/crops/x09_sadadhva_heading_ref-56.png"
+   "[X] X03: The first akṣara of the compound is an open प with no internal diagonal; the heading षडध्वगा on the same page (next line) has the ṣa diagonal. Both passes had read the expected षड् (six); the print has पड (sic: expected षडध्वगकला). Found with a machine OCR comparison (Surya, an open-source OCR program) used as a pointer only. The author, reading the crop with the question framed (not blind), also reads प; outside readers asked."
+  ],
+  "decisions": [
+   "X03"
   ]
  },
  {
@@ -180,6 +186,9 @@
   "notes": [
    "sic: printed वत (expected बत).",
    "No space printed before final ॥ (normalised per convention). Crops: passB/crops/p57_pibati.png, passB/crops/p57_yadasmad_zoom.png"
+  ],
+  "settled": [
+   "d002"
   ]
  },
  {
@@ -206,6 +215,9 @@
   "uncertain": [],
   "notes": [
    "Line-break hyphen after षण्मुख kept."
+  ],
+  "settled": [
+   "d003"
   ]
  },
  {
@@ -258,6 +270,9 @@
   "uncertain": [],
   "notes": [
    "वाह् printed with virama under ह. Crops: passB/crops/p57_nasapascima.png, passB/crops/p57_sincan.png"
+  ],
+  "settled": [
+   "d004"
   ]
  },
  {
@@ -270,7 +285,10 @@
   ],
   "printed_page": "२",
   "uncertain": [],
-  "notes": []
+  "notes": [],
+  "settled": [
+   "d005"
+  ]
  },
  {
   "n": 21,
@@ -290,6 +308,9 @@
    "Verse runs over from scan p. 57 to p. 58.",
    "sic: printed वत (expected बत); no ba-stroke seen. Crop: passB/crops/p57_protksipta.png",
    "Established text: compare/decisions.tsv d006 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
+  ],
+  "settled": [
+   "d006"
   ],
   "decisions": [
    "d006"
@@ -375,6 +396,9 @@
    "शान्ति printed without anusvara. Crop: passB/crops/p58_shanti.png",
    "Established text: compare/decisions.tsv d007 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
   ],
+  "settled": [
+   "d007"
+  ],
   "decisions": [
    "d007"
   ]
@@ -438,6 +462,9 @@
   "notes": [
    "sic: printed विसर्पिंते (expected विसर्पिते); anusvara printed with the repha. Crop: passB/crops/p59_visarpite.png",
    "Established text: compare/decisions.tsv d008 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
+  ],
+  "settled": [
+   "d008"
   ],
   "decisions": [
    "d008"
@@ -662,6 +689,9 @@
    "Prose in larger type, runs over to scan p. 61. Dash printed as a short rule; transcribed –.",
    "Established text: compare/decisions.tsv d009 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
   ],
+  "settled": [
+   "d009"
+  ],
   "decisions": [
    "d009"
   ]
@@ -696,6 +726,9 @@
    "Crop: passB/crops/p61_lalamutra.png",
    "Established text: compare/decisions.tsv d010 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
   ],
+  "settled": [
+   "d010"
+  ],
   "decisions": [
    "d010"
   ]
@@ -712,6 +745,9 @@
   "uncertain": [],
   "notes": [
    "Established text: compare/decisions.tsv d011 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
+  ],
+  "settled": [
+   "d011"
   ],
   "decisions": [
    "d011"
@@ -730,6 +766,9 @@
   "notes": [
    "Established text: compare/decisions.tsv d012 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
   ],
+  "settled": [
+   "d012"
+  ],
   "decisions": [
    "d012"
   ]
@@ -746,6 +785,10 @@
   "uncertain": [],
   "notes": [
    "Established text: compare/decisions.tsv d013, d014 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
+  ],
+  "settled": [
+   "d013",
+   "d014"
   ],
   "decisions": [
    "d013",
@@ -764,6 +807,9 @@
   "uncertain": [],
   "notes": [
    "Established text: compare/decisions.tsv d015 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
+  ],
+  "settled": [
+   "d015"
   ],
   "decisions": [
    "d015"
@@ -797,6 +843,9 @@
    "Line-break hyphen after मधुर kept.",
    "Established text: compare/decisions.tsv d016 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
   ],
+  "settled": [
+   "d016"
+  ],
   "decisions": [
    "d016"
   ]
@@ -813,6 +862,9 @@
   "uncertain": [],
   "notes": [
    "Established text: compare/decisions.tsv d017 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
+  ],
+  "settled": [
+   "d017"
   ],
   "decisions": [
    "d017"
@@ -834,6 +886,9 @@
    "कृ printed with the old ṛ ligature.",
    "Established text: compare/decisions.tsv d018 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
   ],
+  "settled": [
+   "d018"
+  ],
   "decisions": [
    "d018"
   ]
@@ -852,6 +907,9 @@
    "Spaces after some hyphens kept as printed. Hyphens after सुषुम्ना and पूषालम्बुसा fall at line ends.",
    "Established text: compare/decisions.tsv d019 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
   ],
+  "settled": [
+   "d019"
+  ],
   "decisions": [
    "d019"
   ]
@@ -868,6 +926,9 @@
   "uncertain": [],
   "notes": [
    "Established text: compare/decisions.tsv d020 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
+  ],
+  "settled": [
+   "d020"
   ],
   "decisions": [
    "d020"
@@ -902,6 +963,9 @@
    "Line-break hyphen after मानाह kept; spaces after some hyphens as printed.",
    "Established text: compare/decisions.tsv d021 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
   ],
+  "settled": [
+   "d021"
+  ],
   "decisions": [
    "d021"
   ]
@@ -919,6 +983,9 @@
   "notes": [
    "Line-break hyphens after बोधस, ज्ञानोत्सव, मनो kept.",
    "Established text: compare/decisions.tsv d022 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
+  ],
+  "settled": [
+   "d022"
   ],
   "decisions": [
    "d022"
@@ -950,6 +1017,9 @@
    "sic: printed श्लेष्माण (expected श्लेष्माणः). Crop: passB/crops/p62_sardham_slesmana.png",
    "Established text: compare/decisions.tsv d023 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
   ],
+  "settled": [
+   "d023"
+  ],
   "decisions": [
    "d023"
   ]
@@ -980,6 +1050,9 @@
    "असृक् printed with the old ṛ ligature.",
    "Established text: compare/decisions.tsv d024 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
   ],
+  "settled": [
+   "d024"
+  ],
   "decisions": [
    "d024"
   ]
@@ -997,7 +1070,10 @@
   "notes": [
    "Line-break hyphen after कर्ण kept.",
    "Established text: compare/decisions.tsv d025 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs.",
-   "[X] X01: The first akṣara is प्र: the same open प with the diagonal र-stroke as प्राणेन (line 1, same page) and प्राणवातेन (scan p. 57); not घ, whose lower-left bowl is closed (घण्टिकां, scan p. 57). Both passes had read the expected word घ्राण (nostrils); the print has प्राण (sic: expected घ्राण)."
+   "[X] X01: The first akṣara is प्र: the same open प with the diagonal र-stroke as प्राणेन (line 1, same page) and प्राणवातेन (scan p. 57); not घ, whose lower-left bowl is closed (घण्टिकां, scan p. 57). Both passes had read the expected word घ्राण (nostrils); the print has प्राण, probably for घ्राण (prāṇarandhra, \"breath-opening\", is not impossible for the nostrils)."
+  ],
+  "settled": [
+   "d025"
   ],
   "decisions": [
    "d025",
@@ -1017,6 +1093,9 @@
   "notes": [
    "Line-break hyphens after शुक्रमा and तस्मादागतब्र kept.",
    "Established text: compare/decisions.tsv d026 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
+  ],
+  "settled": [
+   "d026"
   ],
   "decisions": [
    "d026"
@@ -1130,6 +1209,9 @@
   "notes": [
    "Inline bracketed editorial reading printed as [एभि-र्यदा मुक्तिः स]; line-break hyphens after ब्रह्म and एभि kept.",
    "कार्यं printed with the combined repha-anusvara sign. Crops: passB/crops/p63_ebhiryad.png, passB/crops/p63_karyam.png"
+  ],
+  "settled": [
+   "d027"
   ]
  },
  {
@@ -1145,6 +1227,9 @@
   "notes": [
    "Line-break hyphen after लो kept.",
    "Established text: compare/decisions.tsv d028 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
+  ],
+  "settled": [
+   "d028"
   ],
   "decisions": [
    "d028"
@@ -1163,6 +1248,9 @@
   "notes": [
    "Established text: compare/decisions.tsv d029 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
   ],
+  "settled": [
+   "d029"
+  ],
   "decisions": [
    "d029"
   ]
@@ -1180,6 +1268,9 @@
   "notes": [
    "मो of मोक्षः is damaged type (looks like स्लो); read मो. Crop: passB/crops/p63_moksah.png",
    "Established text: compare/decisions.tsv d030 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
+  ],
+  "settled": [
+   "d030"
   ],
   "decisions": [
    "d030"
@@ -1200,6 +1291,9 @@
    "Line-break hyphens after के (end of scan p. 63) and संभ kept.",
    "Established text: compare/decisions.tsv d031 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
   ],
+  "settled": [
+   "d031"
+  ],
   "decisions": [
    "d031"
   ]
@@ -1217,6 +1311,9 @@
   "notes": [
    "Line-break hyphen after मांसा kept.",
    "Established text: compare/decisions.tsv d032 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
+  ],
+  "settled": [
+   "d032"
   ],
   "decisions": [
    "d032"
@@ -1236,6 +1333,9 @@
    "Line-break hyphens after केचिद्व and संचारल kept.",
    "Established text: compare/decisions.tsv d033 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
   ],
+  "settled": [
+   "d033"
+  ],
   "decisions": [
    "d033"
   ]
@@ -1253,6 +1353,9 @@
   "notes": [
    "Line-break hyphens after निपा and श्रितल kept. दृ printed with the old ṛ ligature.",
    "Established text: compare/decisions.tsv d034 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
+  ],
+  "settled": [
+   "d034"
   ],
   "decisions": [
    "d034"
@@ -1273,6 +1376,9 @@
   "notes": [
    "Crop: passB/crops/p64_moksapadam.png",
    "Established text: compare/decisions.tsv d035 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
+  ],
+  "settled": [
+   "d035"
   ],
   "decisions": [
    "d035"
@@ -1338,6 +1444,11 @@
    "No space printed before final ॥ (normalised).",
    "Established text: compare/decisions.tsv d036 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
   ],
+  "settled": [
+   "d036",
+   "d037",
+   "d038"
+  ],
   "decisions": [
    "d036"
   ]
@@ -1374,6 +1485,9 @@
    "No punctuation printed after द्वित्रिनाडीभूता at line end. Crops: passB/crops/p64_adharana.png, passB/crops/p65_nadibhuta.png (300-dpi page crops)",
    "A gathering signature '२' is printed at the foot of scan p. 64 (not transcribed).",
    "Established text: compare/decisions.tsv d039 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
+  ],
+  "settled": [
+   "d039"
   ],
   "decisions": [
    "d039"
@@ -1454,6 +1568,9 @@
   "uncertain": [],
   "notes": [
    "Line-break hyphens after कपा and अभिस्र kept; स्रवति begins scan p. 66."
+  ],
+  "settled": [
+   "d040"
   ]
  },
  {
@@ -1484,6 +1601,9 @@
    "Line-break hyphens after विनि, दक्षि, व्या, दक्षिणना kept.",
    "Established text: compare/decisions.tsv d041 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
   ],
+  "settled": [
+   "d041"
+  ],
   "decisions": [
    "d041"
   ]
@@ -1501,6 +1621,9 @@
   "notes": [
    "Line-break hyphens after तपनो and मातृकाक्षरो kept.",
    "Established text: compare/decisions.tsv d042 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs."
+  ],
+  "settled": [
+   "d042"
   ],
   "decisions": [
    "d042"
@@ -1582,7 +1705,14 @@
    "हृ, पृ, शृ, दृ printed with the old ṛ ligatures.",
    "Followed by a short horizontal rule.",
    "Established text: compare/decisions.tsv d043, d044, d045, d046, d047 applied to pass B; where pass B notes or uncertain entries above conflict with a decision, the decision governs.",
-   "[X] X02: The conjunct after ना is a single stacked द्व (one द with व beneath, the width of one akṣara), not द्द्व. Both passes had written the grammatically expected ablative -ād + dvaya; the print has -ādvaya (sic: expected -āddvaya)."
+   "[X] X02: The conjunct after ना is a single stacked द्व (one द with व beneath, the width of one akṣara), not द्द्व. Both passes had written the grammatically expected ablative -ād + dvaya; the print writes -ādvaya: द्व for द्द्व, an ordinary optional spelling (Pāṇini 8.4.65), not a misprint."
+  ],
+  "settled": [
+   "d043",
+   "d044",
+   "d045",
+   "d046",
+   "d047"
   ],
   "decisions": [
    "d043",
