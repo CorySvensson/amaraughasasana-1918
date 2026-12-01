@@ -14,7 +14,7 @@ It records what is printed: misprints are kept and marked *sic* in the notes wit
 The git history of this repository is part of the evidence: every transcription step was committed as it was made (rules in `PROTOCOL.md`, fixed before the first transcription commit).
 
 ## Files
-- `release/`: the established text in Devanagari and IAST (plain text, one unit per line).
+- `release/`: the established text in Devanagari and IAST (plain text, one unit per line). Hyphens: as printed, including hyphens at line ends inside a word, so a word search may need to ignore '-'; the print's dash is written –.
 - `established/text.json`: every unit with its scan page, printed page, notes, *sic* flags and the decisions that settled it.
 - `passA/`, `passB/`: the two independent transcriptions, each with its method and the page crops it used.
 - `compare/`: the machine comparison of the two passes (`differences.tsv`, `boundaries.tsv`), every difference settled from the page image (`decisions.tsv`, crops in `compare/crops/`), the conventions (`CONVENTIONS.md`), a cross-check that used an outside e-text only to point at places worth re-reading (`CROSSCHECK.md`, `crosscheck_decisions.tsv`), and the scripts (`compare/tools/`).
