@@ -29,6 +29,7 @@ The git history of this repository is part of the evidence: every transcription 
 - Both passes were made by the same AI system (Claude, an Anthropic model), run as two separate sessions without access to each other's output, under the author's direction. Independence is procedural: an outside human proofreader is the condition for version 1.0.
 - The cross-checks found three places where both passes had written the expected word instead of the printed one (X01-X03, `compare/CROSSCHECK.md` and `CHANGELOG.md`). They are fixed, with crops.
 - The vernacular couplet (unit 89, scan p. 64) is in small type, and its sense cannot be used to check the letters: in हकारण, मरणहजं, मइ and इसरण the letters read as ह and इ look alike at this resolution. Proofreader first.
+- A machine OCR comparison (Surya, an open-source OCR program) was used only to point to unexpected letters, which were then re-read on the page; see `CHANGELOG.md`.
 - Third-party e-text readings are not reproduced; only our own decisions are recorded.
 
 ## Report a correction
